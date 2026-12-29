@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this code or these data, please cite the paper below."
-title: "LaborDrift: code and data"
+title: "LabourDrift: code and data"
 type: software
 license: MIT
 authors:
   - family-names: "Fonseca"
     given-names: "Bruno Castro Dias da"
-    orcid: "https://orcid.org/0000-0002-1321-7183"
+    orcid: "https://orcid.org/0000-0002-4391-2646"
   - family-names: "Schmidt"
     given-names: "Gabriela Soares"
     orcid: "https://orcid.org/0009-0005-3187-1081"
@@ -16,9 +16,12 @@ authors:
   - family-names: "Freire"
     given-names: "Carlos Torres"
     orcid: "https://orcid.org/0009-0009-5838-1620"
+  - family-names: "Alves"
+    given-names: "Victor Rodrigues"
+    orcid: "https://orcid.org/0009-0003-4556-204X"
 preferred-citation:
   type: unpublished
-  title: "LaborDrift, a skill taxonomy updated from the texts it classifies: digital skill demand in Brazilian job advertisements"
+  title: "LabourDrift, a skill taxonomy updated from the texts it classifies: measuring digital skill demand in Brazilian job advertisements"
   year: 2026
   notes: "Preprint"
   authors:
@@ -30,3 +33,5 @@ preferred-citation:
       given-names: "Nayara Brischi Lemes da"
     - family-names: "Freire"
       given-names: "Carlos Torres"
+    - family-names: "Alves"
+      given-names: "Victor Rodrigues"

@@ -1,9 +1,9 @@
-# LaborDrift: code, gold standard and dictionary
+# LabourDrift: code, gold standard and dictionary
 
-Replication material for *LaborDrift, a skill taxonomy updated from the texts it classifies:
-digital skill demand in Brazilian job advertisements*.
+Replication material for *LabourDrift, a skill taxonomy updated from the texts it classifies:
+measuring digital skill demand in Brazilian job advertisements*.
 
-LaborDrift measures the demand for digital skills in online job ads in two stages.
+LabourDrift measures the demand for digital skills in online job ads in two stages.
 
 1. **Reading in context.** An open-weights large language model reads each ad with the
    annotators' codebook as its prompt. It returns a level on a five-level ladder and the
@@ -18,7 +18,7 @@ returns an official code, a fixed model configuration, and a reserved sample ann
 people, which is used to correct the aggregate shares.
 
 The resources built for the evaluation (the gold standard, the dictionary and the result
-tables) are referred to as **LaborDrift-BR**. The system has been evaluated on Brazilian
+tables) are referred to as **LabourDrift-BR**. The system has been evaluated on Brazilian
 Portuguese only.
 
 Labels are in Brazilian Portuguese, as annotated. The five levels are
@@ -149,10 +149,12 @@ review of each entry.
 
 ## Licence and citation
 
-The code is released under the MIT licence (`LICENSE`). The data, the codebook and the
-result tables are released under CC BY 4.0 (`LICENSE-DATA.md`), which also lists the
-third-party material (CBO 2002, the CBO–ISCO-88 correspondence of the R package ocupacoesBR
-and the ESCO "Digital" collection) and its terms.
+The code is released under the MIT licence (`LICENSE`). The labels, the codebook,
+the dictionary, the model output and the result tables, all produced by the authors, are
+released under CC BY 4.0 (`LICENSE-DATA.md`). That file also lists the third-party material
+(CBO 2002, the CBO–ISCO-88 correspondence of the R package ocupacoesBR and the ESCO "Digital"
+collection) and its terms. The ad texts were written by the employers: they are provided so
+that the results can be verified and are not covered by the CC BY licence.
 
 E-mail addresses, telephone numbers, names of recruiters and personal links in the ad
 texts were replaced by `[EMAIL]`, `[PHONE]`, `[NAME]` and `[LINK]`. Seven advertisers that are

@@ -1,4 +1,4 @@
-"""Shared locations and constants for the LaborDrift code.
+"""Shared locations and constants for the LabourDrift code.
 
 Every script in ``src/`` imports this module instead of building paths by hand, so the
 repository can be cloned anywhere. Data that is too large for the repository (the census

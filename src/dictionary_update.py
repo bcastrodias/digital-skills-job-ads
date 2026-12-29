@@ -111,10 +111,28 @@ def main():
         accepted = sum(mentions_of[t] for t in decisions[decisions["decision"] == "accept"]["term"])
         rows.append((f"census, {name}: mentions without a dictionary entry after the round (%)",
                      round(100 * (unknown_mentions - decided) / total_mentions, 1)))
-        rows.append((f"census, {name}: mentions that gain a skill and a group (% of all mentions)",
+        rows.append((f"census, {name}: mentions of accepted terms (% of all mentions)",
                      round(100 * accepted / total_mentions, 1)))
         rows.append((f"census, {name}: mentions of terms reviewed and rejected (% of all mentions)",
                      round(100 * (decided - accepted) / total_mentions, 1)))
+        # Accepted terms coded as context-dependent gain no group: count the others apart.
+        accepted_rows = decisions[decisions["decision"] == "accept"]
+        in_group = sum(mentions_of[t] for t in accepted_rows[accepted_rows["group"] != paths.DEPENDS]["term"])
+        rows.append((f"census, {name}: mentions that gain a skill in one of the groups (% of all mentions)",
+                     round(100 * in_group / total_mentions, 1)))
+        rows.append((f"census, {name}: mentions that gain a skill in one of the groups (% of unknown mentions)",
+                     round(100 * in_group / unknown_mentions, 1)))
+        # The subtraction above counts only the reviewed terms themselves. Applying the updated
+        # dictionary to every stored string again also resolves longer expressions that contain
+        # a reviewed term, so fewer mentions stay without an entry.
+        updated = dict(production)
+        for row in decisions.itertuples():
+            if row.term not in updated:
+                updated[row.term] = ((row.canonical or row.term, row.group) if row.decision == "accept"
+                                     else ("rejected", paths.NOT_DIGITAL))
+        still_unknown = sum(len(harmonise.scan(skills, updated)[1]) for skills in census["skills"].fillna("") if skills)
+        rows.append((f"census, {name}: mentions without a dictionary entry after reapplying the dictionary (%)",
+                     round(100 * still_unknown / total_mentions, 1)))
 
     # ---- effect on the gold standard: skills returned by the model, before and after
     before = dic_module.load(evaluation_version=True)

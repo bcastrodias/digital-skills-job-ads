@@ -8,11 +8,17 @@ accepted by both,175
 same group among those accepted by both (%),68.0
 "census: mentions without a dictionary entry, before the round (%)",6.7
 "census, reviewer 1 (SIMULATED BY MODELS): mentions without a dictionary entry after the round (%)",3.4
-"census, reviewer 1 (SIMULATED BY MODELS): mentions that gain a skill and a group (% of all mentions)",2.4
+"census, reviewer 1 (SIMULATED BY MODELS): mentions of accepted terms (% of all mentions)",2.4
 "census, reviewer 1 (SIMULATED BY MODELS): mentions of terms reviewed and rejected (% of all mentions)",0.9
+"census, reviewer 1 (SIMULATED BY MODELS): mentions that gain a skill in one of the groups (% of all mentions)",1.8
+"census, reviewer 1 (SIMULATED BY MODELS): mentions that gain a skill in one of the groups (% of unknown mentions)",27.7
+"census, reviewer 1 (SIMULATED BY MODELS): mentions without a dictionary entry after reapplying the dictionary (%)",2.8
 "census, reviewer 2 (SIMULATED BY MODELS): mentions without a dictionary entry after the round (%)",3.4
-"census, reviewer 2 (SIMULATED BY MODELS): mentions that gain a skill and a group (% of all mentions)",2.2
+"census, reviewer 2 (SIMULATED BY MODELS): mentions of accepted terms (% of all mentions)",2.2
 "census, reviewer 2 (SIMULATED BY MODELS): mentions of terms reviewed and rejected (% of all mentions)",1.1
+"census, reviewer 2 (SIMULATED BY MODELS): mentions that gain a skill in one of the groups (% of all mentions)",2.1
+"census, reviewer 2 (SIMULATED BY MODELS): mentions that gain a skill in one of the groups (% of unknown mentions)",31.5
+"census, reviewer 2 (SIMULATED BY MODELS): mentions without a dictionary entry after reapplying the dictionary (%)",2.8
 "gold standard, reviewer 1 (SIMULATED BY MODELS): precision before -> after",91.3 -> 92.1; difference 0.8 (0.2 to 1.5)
 "gold standard, reviewer 1 (SIMULATED BY MODELS): recall before -> after",73.2 -> 73.7; difference 0.5 (0.1 to 1.1)
 "gold standard, reviewer 1 (SIMULATED BY MODELS): F1 before -> after",81.2 -> 81.9; difference 0.7 (0.3 to 1.2)

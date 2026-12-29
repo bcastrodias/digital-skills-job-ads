@@ -9,9 +9,9 @@ one inference provider pinned with fallback disabled. The parameters are read fr
 THIS SCRIPT CALLS A PAID API. The endpoint, the key and the provider come from the
 environment (see ``.env.example``):
 
-    LABORDRIFT_API_BASE   base URL of an OpenAI-compatible endpoint that serves the model
-    LABORDRIFT_API_KEY    key for that endpoint
-    LABORDRIFT_PROVIDER   optional: the single inference provider to pin
+    LABOURDRIFT_API_BASE   base URL of an OpenAI-compatible endpoint that serves the model
+    LABOURDRIFT_API_KEY    key for that endpoint
+    LABOURDRIFT_PROVIDER   optional: the single inference provider to pin
 
 Input: a CSV with the columns ``vacancy_id, title, company, description``.
 Output: one JSON line per ad, appended to the output file:
@@ -57,7 +57,7 @@ EXPIRED_MARK = "não está mais disponível"  # "is no longer available": the ad
 def extra_body():
     """Request fields beyond the standard chat-completion ones."""
     body = {"reasoning": {"enabled": SETTINGS["reasoning_enabled"]}}
-    provider = os.getenv("LABORDRIFT_PROVIDER", "").strip()
+    provider = os.getenv("LABOURDRIFT_PROVIDER", "").strip()
     if provider:
         body["provider"] = {"order": [provider], "allow_fallbacks": False}
     return body
@@ -76,12 +76,12 @@ def client():
             if "=" in line and not line.lstrip().startswith("#"):
                 key, value = line.split("=", 1)
                 os.environ.setdefault(key.strip(), value.strip())
-    missing = [name for name in ("LABORDRIFT_API_BASE", "LABORDRIFT_API_KEY") if not os.getenv(name)]
+    missing = [name for name in ("LABOURDRIFT_API_BASE", "LABOURDRIFT_API_KEY") if not os.getenv(name)]
     if missing:
         raise SystemExit(f"Set the environment variables {', '.join(missing)} (see .env.example).")
     EXTRA_BODY.clear()
     EXTRA_BODY.update(extra_body())             # the provider may have come from .env
-    return OpenAI(api_key=os.environ["LABORDRIFT_API_KEY"], base_url=os.environ["LABORDRIFT_API_BASE"], timeout=120)
+    return OpenAI(api_key=os.environ["LABOURDRIFT_API_KEY"], base_url=os.environ["LABOURDRIFT_API_BASE"], timeout=120)
 
 
 def call(api, ad):
