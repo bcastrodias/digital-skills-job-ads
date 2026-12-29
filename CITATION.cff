@@ -20,10 +20,12 @@ authors:
     given-names: "Victor Rodrigues"
     orcid: "https://orcid.org/0009-0003-4556-204X"
 preferred-citation:
-  type: unpublished
-  title: "LabourDrift, a skill taxonomy updated from the texts it classifies: measuring digital skill demand in Brazilian job advertisements"
+  type: article
+  doi: "10.5281/zenodo.25771688"
+  url: "https://doi.org/10.5281/zenodo.25771688"
+  title: "LabourDrift, a system whose skill taxonomy is updated from the texts it classifies: measuring digital skill demand in Brazilian job advertisements"
   year: 2026
-  notes: "Preprint"
+  notes: "Preprint, Zenodo"
   authors:
     - family-names: "Fonseca"
       given-names: "Bruno Castro Dias da"

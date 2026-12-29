@@ -1,6 +1,6 @@
 # LabourDrift: code, gold standard and dictionary
 
-Replication material for *LabourDrift, a skill taxonomy updated from the texts it classifies:
+Replication material for *LabourDrift, a system whose skill taxonomy is updated from the texts it classifies:
 measuring digital skill demand in Brazilian job advertisements*.
 
 LabourDrift measures the demand for digital skills in online job ads in two stages.
@@ -161,6 +161,7 @@ texts were replaced by `[EMAIL]`, `[PHONE]`, `[NAME]` and `[LINK]`. Seven advert
 natural persons, or whose name ends with the name of a recruiter, have `[NAME]` in the
 company column. The model read the original texts; the replacement does not touch any label.
 
-To cite this repository, use `CITATION.cff`. An English translation of the annotation
+The preprint is available at https://doi.org/10.5281/zenodo.25771688. To cite this repository,
+use `CITATION.cff`. An English translation of the annotation
 codebook is in `codebook/codebook_en.md`; the Portuguese text is the one the annotators and
 the model received.
