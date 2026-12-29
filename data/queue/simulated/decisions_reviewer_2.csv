@@ -1,0 +1,302 @@
+id,decision,canonical,group
+Q001,accept,Canais digitais,PRODB
+Q002,accept,Plataformas digitais,PRODB
+Q003,reject,,
+Q004,reject,,
+Q005,accept,Plataformas digitais,PRODB
+Q006,accept,Atendimento digital,PRODB
+Q007,accept,Atendimento digital,PRODB
+Q008,reject,,
+Q009,reject,,
+Q010,accept,Banco de dados,IT03
+Q011,reject,,
+Q012,reject,,
+Q013,accept,Videoconferência,PRODB
+Q014,accept,Vendas online,MRKT
+Q015,accept,Webinar,PRODB
+Q016,accept,Sites,PRODB
+Q017,accept,Portais digitais,PRODB
+Q018,reject,,
+Q019,reject,,
+Q020,accept,Videochamada,PRODB
+Q021,accept,Chat,PRODB
+Q022,accept,Banco de dados,IT03
+Q023,accept,Entrevistas online,PRODB
+Q024,accept,Excel,PRODB
+Q025,accept,Transmissões ao vivo,MRKT
+Q026,reject,,
+Q027,reject,,
+Q028,accept,WhatsApp,PRODB
+Q029,reject,,
+Q030,accept,Arquivos digitais,PRODB
+Q031,accept,Plataformas de delivery,LOGOP
+Q032,accept,Plataformas de atendimento,IT10
+Q033,accept,Mala direta,PRODB
+Q034,accept,Plataformas digitais,PRODB
+Q035,accept,Plataformas digitais,PRODB
+Q036,reject,,
+Q037,accept,Plataformas de emprego,PRODB
+Q038,accept,Canais digitais,PRODB
+Q039,reject,,
+Q040,accept,Mídia paga,MRKT
+Q041,reject,,
+Q042,reject,,
+Q043,accept,Portais digitais,PRODB
+Q044,reject,,
+Q045,accept,Backup,IT06
+Q046,accept,Carteiras digitais,DEPENDE
+Q047,reject,,
+Q048,accept,Gestão de estoque em sistema,LOGOP
+Q049,reject,,
+Q050,accept,Estoque virtual,LOGOP
+Q051,accept,Hardware,IT08
+Q052,reject,,
+Q053,accept,Mídias digitais,MRKT
+Q054,reject,,
+Q055,accept,Urnas eletrônicas,DEPENDE
+Q056,reject,,
+Q057,accept,Loja virtual,MRKT
+Q058,reject,,
+Q059,accept,Treinamentos online,PRODB
+Q060,accept,CT-e,FISC
+Q061,accept,XML,DEPENDE
+Q062,reject,,
+Q063,accept,Videochamada,PRODB
+Q064,reject,,
+Q065,accept,Plataformas de vendas,IT10
+Q066,accept,Links de pagamento,PRODB
+Q067,accept,Plataformas digitais,PRODB
+Q068,accept,E-mail,PRODB
+Q069,accept,Atendimento digital,PRODB
+Q070,reject,,
+Q071,reject,,
+Q072,accept,Plataformas internas,PRODB
+Q073,accept,Computação,PRODB
+Q074,accept,Automação,DEPENDE
+Q075,accept,Videoconferência,PRODB
+Q076,accept,E-mail,PRODB
+Q077,accept,Portal do cliente,PRODB
+Q078,accept,Rastreador,DEPENDE
+Q079,accept,Mailing,MRKT
+Q080,accept,Portal do cliente,PRODB
+Q081,reject,,
+Q082,reject,,
+Q083,accept,Vendas online,MRKT
+Q084,accept,Campanhas digitais,MRKT
+Q085,accept,Blog,MRKT
+Q086,accept,Assinatura digital,PRODB
+Q087,reject,,
+Q088,reject,,
+Q089,accept,Clique e retire,LOGOP
+Q090,accept,Aplicativos de entrega,LOGOP
+Q091,accept,Aplicativos de pesquisa,DEPENDE
+Q092,accept,Vendas online,MRKT
+Q093,accept,CT-e,FISC
+Q094,reject,,
+Q095,reject,,
+Q096,accept,Videoconferência,PRODB
+Q097,accept,Portais imobiliários,MRKT
+Q098,accept,Aplicativos,PRODB
+Q099,reject,,
+Q100,accept,Discadores telefônicos,IT11
+Q101,accept,Webinar,PRODB
+Q102,reject,,
+Q103,accept,Microsoft Access,IT03
+Q104,accept,Totens eletrônicos,DEPENDE
+Q105,accept,Meios digitais,PRODB
+Q106,accept,TikTok,MRKT
+Q107,accept,Plataformas de divulgação,MRKT
+Q108,accept,Computação,PRODB
+Q109,accept,Portal de atendimento,PRODB
+Q110,accept,Plataformas de gestão de leads,IT10
+Q111,accept,Portais de compras,IT10
+Q112,reject,,
+Q113,reject,,
+Q114,reject,,
+Q115,accept,Portal da montadora,PRODB
+Q116,accept,Plataformas internas,PRODB
+Q117,reject,,
+Q118,accept,Portais de compras públicas,IT10
+Q119,accept,Adobe Illustrator,DSGNG
+Q120,accept,Plataformas de emprego,PRODB
+Q121,reject,,
+Q122,accept,Plataformas de vendas,IT10
+Q123,accept,Leitura de códigos de barras,LOGOP
+Q124,accept,Videoconferência,PRODB
+Q125,reject,,
+Q126,accept,Contas digitais,DEPENDE
+Q127,reject,,
+Q128,accept,Entrevistas online,PRODB
+Q129,reject,,
+Q130,reject,,
+Q131,reject,,
+Q132,accept,Processos em sistemas,PRODB
+Q133,reject,,
+Q134,reject,,
+Q135,accept,Arquivos digitais,PRODB
+Q136,accept,Newsletter,MRKT
+Q137,accept,Portais de operadoras,PRODB
+Q138,reject,,
+Q139,accept,Atendimento digital,PRODB
+Q140,accept,UniLoft,PRODB
+Q141,accept,Plataformas corporativas,PRODB
+Q142,accept,Dispositivos digitais,PRODB
+Q143,accept,E-mail,PRODB
+Q144,reject,,
+Q145,accept,Portal de acordos,IT10
+Q146,accept,Canais digitais de comunicação,PRODB
+Q147,reject,,
+Q148,reject,,
+Q149,accept,Plataformas de aprendizagem,PRODB
+Q150,reject,,
+Q151,accept,Blog,MRKT
+Q152,accept,Dispositivos móveis,PRODB
+Q153,accept,DCIM,IT06
+Q154,accept,Plataformas de divulgação de vagas,PRODB
+Q155,accept,Portais digitais,PRODB
+Q156,reject,,
+Q157,accept,Documentos digitais,PRODB
+Q158,reject,,
+Q159,accept,Plataformas especializadas,DEPENDE
+Q160,accept,Plataforma da marca,PRODB
+Q161,accept,Plataformas de emprego,PRODB
+Q162,accept,Plataformas de gestão,IT10
+Q163,reject,,
+Q164,accept,Newsletter,MRKT
+Q165,reject,,
+Q166,accept,Pipelines de dados,IT03
+Q167,reject,,
+Q168,accept,Edição de imagens,DSGNG
+Q169,reject,,
+Q170,reject,,
+Q171,accept,Plataformas de vendas online,MRKT
+Q172,accept,Plataformas de vendas online,MRKT
+Q173,reject,,
+Q174,accept,Sites,PRODB
+Q175,accept,Portal de cubagem,LOGOP
+Q176,accept,Motion graphics,DSGNG
+Q177,accept,Servidor,IT06
+Q178,accept,Plataformas de treinamento,PRODB
+Q179,reject,,
+Q180,reject,,
+Q181,accept,Leitura de códigos de barras,LOGOP
+Q182,accept,Plataformas de atendimento,IT10
+Q183,reject,,
+Q184,accept,Plataforma Lopes,IT10
+Q185,accept,Plataformas de clientes,PRODB
+Q186,reject,,
+Q187,reject,,
+Q188,accept,Microsoft Outlook,PRODB
+Q189,accept,Videoconferência,PRODB
+Q190,accept,Microcomputadores,PRODB
+Q191,reject,,
+Q192,accept,Aplicativos de campo,LOGOP
+Q193,accept,Vendas online,MRKT
+Q194,reject,,
+Q195,accept,Prospecção digital,MRKT
+Q196,accept,Editores de texto,PRODB
+Q197,accept,Treinamentos online,PRODB
+Q198,accept,Parâmetros UTM,MRKT
+Q199,reject,,
+Q200,accept,Cadastros informatizados,PRODB
+Q201,accept,Consultas a bancos de dados,IT03
+Q202,accept,Python,IT01
+Q203,reject,,
+Q204,reject,,
+Q205,accept,Aulas online,PRODB
+Q206,accept,Ambiente virtual de aprendizagem,PRODB
+Q207,accept,Documentos fiscais eletrônicos,FISC
+Q208,accept,Plataformas de vendas online,MRKT
+Q209,reject,,
+Q210,accept,Formalização digital,PRODB
+Q211,reject,,
+Q212,reject,,
+Q213,reject,,
+Q214,accept,Formulários eletrônicos de ordens de serviço,LOGOP
+Q215,accept,Aplicativos de entrega,LOGOP
+Q216,accept,Plataforma de relacionamento,DEPENDE
+Q217,reject,,
+Q218,accept,Cadastramento biométrico,IT11
+Q219,accept,Anúncios pagos,MRKT
+Q220,accept,Processamento eletrônico de prescrições,LOGOP
+Q221,accept,Arquivos digitais,PRODB
+Q222,reject,,
+Q223,reject,,
+Q224,accept,Pedidos online,LOGOP
+Q225,accept,NFT,DEPENDE
+Q226,accept,Microsoft Office,PRODB
+Q227,accept,Fórmulas complexas,IT14
+Q228,accept,Portais governamentais,PRODB
+Q229,accept,WhatsApp,PRODB
+Q230,accept,Geolocalização,DEPENDE
+Q231,accept,Handhelds,LOGOP
+Q232,reject,,
+Q233,accept,Pregão eletrônico,IT10
+Q234,reject,,
+Q235,reject,,
+Q236,accept,CRF eletrônico,DEPENDE
+Q237,accept,Plataformas de vendas,IT10
+Q238,reject,,
+Q239,reject,,
+Q240,accept,Microsoft Word,PRODB
+Q241,accept,Entrevistas online,PRODB
+Q242,accept,TikTok Shop,MRKT
+Q243,accept,Hubs de integração,DEPENDE
+Q244,accept,Extranet,PRODB
+Q245,reject,,
+Q246,reject,,
+Q247,accept,Smartsheet,IT14
+Q248,accept,Controle de versão,IT06
+Q249,reject,,
+Q250,accept,Sistema supervisório,AUTIND
+Q251,accept,Controles em sistemas,PRODB
+Q252,reject,,
+Q253,reject,,
+Q254,accept,Peticionamento eletrônico,PRODB
+Q255,accept,Freshservice,IT08
+Q256,reject,,
+Q257,reject,,
+Q258,accept,Lançamentos em sistemas,PRODB
+Q259,reject,,
+Q260,reject,,
+Q261,reject,,
+Q262,reject,,
+Q263,reject,,
+Q264,accept,WhatsApp,PRODB
+Q265,accept,Portal de multas,LOGOP
+Q266,accept,Plataformas digitais,PRODB
+Q267,reject,,
+Q268,accept,Plataformas de compras,IT10
+Q269,accept,Plataformas de busca de candidatos,PRODB
+Q270,reject,,
+Q271,accept,WhatsApp,PRODB
+Q272,accept,Edição de fotos e vídeos,DSGNG
+Q273,reject,,
+Q274,accept,Documentos digitais,PRODB
+Q275,accept,UniLDM,PRODB
+Q276,accept,Assinatura eletrônica,PRODB
+Q277,reject,,
+Q278,accept,Plataformas governamentais,PRODB
+Q279,accept,Facebook,MRKT
+Q280,accept,SNGPC,LOGOP
+Q281,accept,Canais digitais de comunicação,PRODB
+Q282,accept,SketchUp,CAD3D
+Q283,accept,Tecnologias educacionais,DEPENDE
+Q284,accept,Atendimento digital,PRODB
+Q285,reject,,
+Q286,reject,,
+Q287,accept,BDGC,IT08
+Q288,reject,,
+Q289,reject,,
+Q290,accept,Protocolos eletrônicos,PRODB
+Q291,reject,,
+Q292,reject,,
+Q293,accept,Avantisys,IT10
+Q294,reject,,
+Q295,accept,Controle de versão de código,IT06
+Q296,reject,,
+Q297,accept,Octadesk,IT10
+Q298,reject,,
+Q299,accept,Inteligência artificial,DEPENDE
+Q300,accept,Pacotes de escritório,PRODB
+Q301,accept,Autodesk 3ds Max,CAD3D

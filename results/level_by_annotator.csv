@@ -1,0 +1,11 @@
+subset,annotator,n,kappa_with_other_annotators,kappa_with_model
+all pairs,all,1000,0.636,0.736
+all pairs,A,250,0.564,0.561
+all pairs,B,250,0.565,0.588
+all pairs,C,250,0.697,0.92
+all pairs,D,250,0.719,0.89
+without the most concordant pair (CD),all,834,0.582,0.699
+without the most concordant pair (CD),A,250,0.564,0.561
+without the most concordant pair (CD),B,250,0.565,0.588
+without the most concordant pair (CD),C,167,0.595,0.921
+without the most concordant pair (CD),D,167,0.629,0.875

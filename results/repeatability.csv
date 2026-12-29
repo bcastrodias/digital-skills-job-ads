@@ -1,0 +1,15 @@
+﻿measure,value,ci95
+ads with 10 valid answers,300,
+"same day, day 1 | level: % of answers that change between two runs",1.07,0.3 to 1.9
+"same day, day 1 | digital yes/no: % that changes",0.93,0.3 to 1.8
+"same day, day 1 | skills: % with a different harmonised set",5.77,3.9 to 7.9
+"same day, day 2 | level: % of answers that change between two runs",1.27,0.5 to 2.3
+"same day, day 2 | digital yes/no: % that changes",0.93,0.3 to 1.8
+"same day, day 2 | skills: % with a different harmonised set",5.33,3.5 to 7.5
+different days (day 1 x day 2) | level: % of answers that change between two runs,1.23,0.5 to 2.1
+different days (day 1 x day 2) | digital yes/no: % that changes,0.99,0.3 to 1.8
+different days (day 1 x day 2) | skills: % with a different harmonised set,5.51,3.7 to 7.5
+level: ads with any change over the 10 runs,10,
+level: ads whose most frequent level differs between the days,2,
+"% digital per run, day 1 (min to max)",39.0 to 39.7,
+"% digital per run, day 2 (min to max)",38.7 to 40.0,

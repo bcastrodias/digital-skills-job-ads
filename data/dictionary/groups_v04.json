@@ -1,0 +1,94 @@
+{
+ "IT01": {
+  "nome": "Linguagens de programação",
+  "definicao": "programar em alguma linguagem de programação (Java, Python, C#, .NET, PHP, C/C++, Go, Ruby, Kotlin, Delphi, COBOL, ABAP, PL/SQL) ou lógica de programação. Não conta: VBA ou macros de Excel."
+ },
+ "IT02": {
+  "nome": "Desenvolvimento web e mobile",
+  "definicao": "desenvolvimento web ou mobile: HTML, CSS, JavaScript, React, Angular, Vue, Node, front-end, back-end, full stack, Android, iOS, Flutter, WordPress, VTEX, Shopify, APIs REST. Não conta: desenvolvimento de pessoas, negócios ou produtos físicos."
+ },
+ "IT03": {
+  "nome": "Bancos de dados e SQL",
+  "definicao": "bancos de dados e SQL: SQL, MySQL, PostgreSQL, SQL Server, Oracle (banco), MongoDB, modelagem de dados, ETL, data warehouse, Spark, Databricks, BigQuery. Não conta: banco de horas, banco de talentos, Oracle como ERP."
+ },
+ "IT04": {
+  "nome": "Dados, BI e visualização",
+  "definicao": "dados, BI e visualização: Power BI, Tableau, Looker, Qlik, dashboards, análise de dados com ferramenta de dados, Power Query, DAX. Não conta: Excel intermediário ou avançado, PROCV e tabelas dinâmicas sem ferramenta de BI (IT14); elaborar relatórios gerenciais, acompanhar indicadores ou 'análise de dados' sem ferramenta citada."
+ },
+ "IT05": {
+  "nome": "Ciência de dados, IA e ML",
+  "definicao": "ciência de dados, IA e aprendizado de máquina: machine learning, modelos preditivos, estatística aplicada, R, SAS, SPSS, TensorFlow, PyTorch, NLP, visão computacional. Não conta: apenas usar ferramentas de IA; inteligência de mercado."
+ },
+ "IT06": {
+  "nome": "Cloud, DevOps e infraestrutura",
+  "definicao": "nuvem, DevOps e infraestrutura de servidores: AWS, Azure, GCP, Docker, Kubernetes, CI/CD, Git, Linux, servidores, virtualização, backup, monitoramento de servidores ou aplicações. Não conta: monitoramento de frota, câmeras, produção; servidor público."
+ },
+ "IT07": {
+  "nome": "Engenharia de software e arquitetura",
+  "definicao": "engenharia e arquitetura de software: arquitetura de sistemas, microsserviços, APIs, design patterns, orientação a objetos, mensageria (Kafka, RabbitMQ), integração entre sistemas, code review. Não conta: boas práticas de fabricação; integração de equipes."
+ },
+ "IT08": {
+  "nome": "Testes, qualidade e QA",
+  "definicao": "testes e qualidade de software: testes automatizados, unitários ou de integração, Selenium, Cypress, Postman, casos de teste, QA de software, homologação de sistemas. Não conta: testes de equipamentos, produtos, laboratório ou A/B de marketing."
+ },
+ "IT09": {
+  "nome": "Segurança da informação",
+  "definicao": "segurança da informação: cibersegurança, LGPD, firewall, VPN, gestão de vulnerabilidades, controle de acesso a sistemas, ISO 27001, resposta a incidentes. Não conta: segurança do trabalho, patrimonial ou eletrônica, CFTV, vigilância."
+ },
+ "IT10": {
+  "nome": "Sistemas de gestão, ERP e CRM",
+  "definicao": "usar, parametrizar ou dar suporte a sistemas de gestão empresarial (ERP) ou de relacionamento com clientes (CRM), citados pelo nome ou de forma genérica: SAP, TOTVS, Protheus, RM, Oracle ERP, Microsoft Dynamics, Senior, Sankhya, Omie, Bling, Salesforce, HubSpot, Pipedrive, ServiceNow, ou 'ERP', 'CRM', 'sistema de gestão', 'sistema integrado' sem nome. Não conta: sistemas e obrigações fiscais e contábeis (SPED, eSocial, NF-e, escrituração: FISC); sistemas de logística, loja e marketplace (WMS, TMS, PDV: LOGOP); plataformas de marketing digital e anúncios (RD Station, Google Ads: MRKT); 'sistema' ou 'sistema interno' sem indicação de que é ERP, CRM ou de gestão; sistema de gestão da qualidade, ambiental ou de segurança (ISO), que é método e não software; CRM como registro no conselho de medicina; 'relacionamento com clientes' sem sistema citado."
+ },
+ "IT11": {
+  "nome": "Redes, suporte e telecom",
+  "definicao": "suporte técnico de TI, redes e telecom: help desk, service desk, chamados de TI, redes de computadores, cabeamento estruturado, fibra óptica, roteadores, switches, Windows e sistemas operacionais, manutenção de computadores, ITIL. Não conta: redes sociais, redes de lojas, suporte administrativo, comercial ou ao cliente."
+ },
+ "IT12": {
+  "nome": "Gestão de projetos e ágeis",
+  "definicao": "gestão de projetos de software e métodos ágeis: Scrum, Kanban, Jira, metodologias ágeis, sprints, product owner, gestão de produto digital, governança de TI. Não conta: projetos de obras, engenharia, eventos ou marketing; lean manufacturing."
+ },
+ "IT13": {
+  "nome": "Automação, RPA e scripts",
+  "definicao": "automação de processos com software: RPA, UiPath, Power Automate, scripts, VBA, macros, Zapier, n8n. Não conta: automação industrial (CLP, SCADA), predial, residencial ou de marketing."
+ },
+ "IT14": {
+  "nome": "Produtividade e documentação",
+  "definicao": "produtividade e documentação avançadas: Excel intermediário ou avançado (PROCV, tabelas dinâmicas, fórmulas avançadas), documentação técnica de sistemas, Visio, BPMN, SharePoint, Confluence, Notion. Não conta: pacote Office, Excel básico, Word, e-mail, informática básica (PRODB); VBA e macros (IT13); Power Query, DAX, dashboards e ferramentas de BI (IT04)."
+ },
+ "DSGN": {
+  "nome": "Design e UX",
+  "definicao": "design de interfaces e experiência do usuário: UX, UI, Figma, Adobe XD, prototipagem de telas, design system, usabilidade, pesquisa com usuários. Não conta: design gráfico de peças, Canva, Photoshop ou Illustrator sozinhos; experiência do cliente."
+ },
+ "GENAI": {
+  "nome": "IA generativa",
+  "definicao": "IA generativa: usar ou desenvolver com ChatGPT, Copilot, Gemini, LLMs, engenharia de prompts, RAG, agentes de IA."
+ },
+ "FISC": {
+  "nome": "Sistemas fiscais e contábeis",
+  "definicao": "elaborar, escriturar ou transmitir obrigações fiscais, contábeis e trabalhistas em sistemas do governo ou em software de escrituração: SPED (ECD, ECF, EFD ICMS/IPI, EFD-Contribuições, EFD-Reinf), eSocial, DCTF, DCTFWeb, GIA, DIRF, emissão de NF-e, NFS-e ou CT-e, sistemas de escrituração fiscal e contábil (ex.: Domínio). Não conta: ERP ou sistema de gestão genérico (IT10); planilhas fiscais simples; conhecimento de legislação tributária, apuração ou cálculo de impostos sem obrigação acessória ou sistema citado; 'emitir' ou 'lançar notas fiscais' sem documento eletrônico ou sistema citado."
+ },
+ "MRKT": {
+  "nome": "Marketing digital e redes sociais",
+  "definicao": "fazer marketing em meios digitais: gestão das redes sociais da empresa (Instagram, Facebook, LinkedIn, TikTok), criação e publicação de conteúdo para redes sociais, tráfego pago, Google Ads, Meta Ads, SEO, automação de marketing (RD Station), WhatsApp Business como ferramenta de divulgação ou vendas. Não conta: rede social, WhatsApp ou e-mail citados só como canal de contato, de candidatura ou de atendimento ao cliente; marketing tradicional e relações públicas; criação de artes ou edição de imagem e vídeo com software de design (DSGNG); CRM de vendas (IT10); venda em marketplace ou loja virtual (LOGOP)."
+ },
+ "CAD3D": {
+  "nome": "CAD, BIM e modelagem 3D",
+  "definicao": "usar softwares de desenho técnico, CAD, BIM e modelagem 3D: AutoCAD, SolidWorks, Revit, SketchUp, Promob, elaboração de projetos ou desenhos técnicos em software. Não conta: leitura e interpretação de desenho técnico sem software; desenho ou projeto sem software citado; operação ou programação de máquinas CNC (AUTIND); design gráfico e edição de imagem, Photoshop, Illustrator, CorelDRAW (DSGNG)."
+ },
+ "LOGOP": {
+  "nome": "Logística, operações e e-commerce",
+  "definicao": "sistemas de logística, operações e e-commerce: WMS, TMS, PDV, coletor de dados, Mercado Livre, Shopee, e-commerce, marketplace. Não conta: ERP genérico, sistemas fiscais, logística reversa sem sistema."
+ },
+ "AUTIND": {
+  "nome": "Automação industrial: programação de CLP, CNC e supervisórios",
+  "definicao": "programar, configurar ou parametrizar sistemas de automação industrial: CLP (ladder), SCADA e sistemas supervisórios, IHM, programação de máquinas CNC, programação de robôs industriais. Não conta: apenas operar ou preparar máquina CNC ou linha automatizada; manutenção elétrica ou eletromecânica, comandos elétricos, painéis, sensores e instrumentação sem programação; 'automação industrial' citada só como área de conhecimento ou segmento da empresa; automação de escritório, RPA, scripts e macros (IT13); automação predial ou residencial."
+ },
+ "PRODB": {
+  "nome": "Produtividade básica e pacote Office",
+  "definicao": "pacote Office, Word, PowerPoint, Outlook, Google Workspace, Microsoft 365, informática básica, ferramentas digitais de escritório. Não conta: Excel avançado, VBA, macros, Power Query, SharePoint, Confluence, Notion (cobertos por outros grupos)."
+ },
+ "DSGNG": {
+  "nome": "Design gráfico e edição de imagem",
+  "definicao": "design gráfico e edição de imagem ou vídeo com software: Photoshop, Illustrator, Canva, CorelDRAW, After Effects, Premiere, edição de vídeo, criação de peças gráficas digitais (inclusive artes para redes sociais quando a vaga pede produzir a peça). Não conta: design de interfaces, UX/UI e Figma (DSGN); CAD e modelagem 3D (CAD3D); planejar, redigir ou publicar conteúdo em redes sociais sem produzir a peça (MRKT); 'criar artes', 'identidade visual' ou 'comunicação visual' sem ferramenta ou meio digital citado."
+ }
+}

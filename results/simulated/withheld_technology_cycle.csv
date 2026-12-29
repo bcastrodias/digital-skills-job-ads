@@ -1,0 +1,4 @@
+﻿phase,mentions_pct,ci95,ads_pct,n_mentions,n_ads,controls_with_accepted_term
+dictionary without generative AI,0.0,by construction,0.0,1142,782,not available
+before: blind tagger,79.7,77.3 to 82.1,80.9,1142,782,not available
+after: blind tagger + queue,96.1,94.8 to 97.3,99.2,1142,782,not available

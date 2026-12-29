@@ -1,0 +1,7 @@
+question,subset,n,agreement,weighted_agreement,kappa,linear_kappa,agreement_ci95,weighted_agreement_ci95,kappa_ci95,linear_kappa_ci95,krippendorff_alpha
+level,all pairs,500,0.736,0.775,0.636,0.768,0.70 to 0.77,0.73 to 0.82,0.58 to 0.69,0.73 to 0.81,0.839
+level,without the pair C-D,417,0.698,0.741,0.582,0.734,0.65 to 0.74,0.69 to 0.79,0.53 to 0.64,0.69 to 0.78,0.815
+it_function,all pairs,500,0.986,0.994,0.908,,0.97 to 1.00,0.99 to 1.00,0.83 to 0.97,,0.908
+it_function,without the pair C-D,417,0.983,0.993,0.889,,0.97 to 1.00,0.99 to 1.00,0.80 to 0.97,,0.89
+area,all pairs,500,0.832,0.829,0.783,,0.80 to 0.86,0.78 to 0.87,0.74 to 0.82,,0.783
+area,without the pair C-D,417,0.832,0.848,0.781,,0.79 to 0.87,0.80 to 0.89,0.73 to 0.83,,0.781

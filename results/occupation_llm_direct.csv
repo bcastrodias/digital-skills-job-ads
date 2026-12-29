@@ -1,0 +1,24 @@
+﻿measure,slice,instrument,n,accuracy,accuracy_ci,weighted,weighted_ci,kappa
+area,all,Frozen coder,500,85.0,81.8 to 88.0,84.2,79.7 to 88.4,0.808
+area,all,"LLM, codebook question",500,88.2,85.4 to 90.8,86.3,81.8 to 90.3,0.847
+area,all,"LLM, CBO code from memory",500,46.4,42.0 to 50.6,46.8,40.8 to 52.8,0.371
+area,all,Annotator x annotator,500,83.2,80.0 to 86.4,82.9,78.2 to 87.2,0.783
+"area, paired difference",all,Coder - LLM (codebook),500,-3.2,-6.6 to 0.2,-2.1,-6.6 to 2.6,
+"area, paired difference",all,Coder - LLM (CBO code),500,38.6,33.6 to 43.6,37.4,30.6 to 44.1,
+area,code kept by the coder,Frozen coder,423,87.5,84.1 to 90.4,88.4,84.6 to 92.0,0.84
+area,code kept by the coder,"LLM, codebook question",423,88.4,85.3 to 91.3,87.1,82.4 to 91.0,0.851
+area,code kept by the coder,"LLM, CBO code from memory",423,47.8,43.0 to 52.5,48.1,41.6 to 54.7,0.387
+area,code kept by the coder,Annotator x annotator,423,84.4,80.9 to 87.8,84.7,80.3 to 88.9,0.8
+"area, paired difference",code kept by the coder,Coder - LLM (codebook),423,-0.9,-4.4 to 2.5,1.4,-2.9 to 6.0,
+"area, paired difference",code kept by the coder,Coder - LLM (CBO code),423,39.7,34.4 to 45.1,40.3,33.1 to 47.3,
+area,code not kept (bi-encoder only),Frozen coder,77,71.4,61.4 to 81.1,60.6,45.7 to 77.0,0.619
+area,code not kept (bi-encoder only),"LLM, codebook question",77,87.0,79.5 to 93.8,82.1,68.5 to 93.9,0.825
+area,code not kept (bi-encoder only),"LLM, CBO code from memory",77,39.0,27.9 to 49.4,39.2,24.6 to 55.0,0.28
+area,code not kept (bi-encoder only),Annotator x annotator,77,76.6,67.1 to 85.7,72.1,57.4 to 86.0,0.683
+"area, paired difference",code not kept (bi-encoder only),Coder - LLM (codebook),77,-15.6,-26.7 to -5.3,-21.6,-36.6 to -6.8,
+"area, paired difference",code not kept (bi-encoder only),Coder - LLM (CBO code),77,32.5,18.2 to 46.1,21.3,1.4 to 41.8,
+IT function,all,Frozen coder,500,98.2,97.0 to 99.2,99.6,99.3 to 99.9,0.873
+IT function,all,"LLM, codebook question",500,99.4,98.6 to 100.0,99.9,99.8 to 100.0,0.961
+IT function,all,"LLM, CBO code from memory",500,94.6,92.6 to 96.4,98.4,97.4 to 99.2,0.611
+IT function,all,Annotator x annotator,500,98.6,97.4 to 99.4,99.4,98.7 to 99.9,0.908
+"IT function, paired difference",all,Coder - LLM (codebook),500,-1.2,-2.4 to -0.2,-0.3,-0.6 to -0.1,

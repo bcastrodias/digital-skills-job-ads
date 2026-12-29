@@ -1,0 +1,3 @@
+﻿lista,frases,itens_do_gabarito,cobertura,deteccao_quando_coberto,sensibilidade_pond,especificidade_pond,prevalencia_digital,prevalencia_gabarito,n,acerto,acerto_ponderado,kappa,acerto_ic,acerto_ponderado_ic,kappa_ic
+"ESCO Digital pt, literal",1903,1451,0.074,1.0,0.237,0.962,0.108,0.349,500,0.632,0.709,0.294,[0.59; 0.67],[0.66; 0.76],[0.22; 0.36]
+"ESCO Digital pt, generosa",3086,1451,0.098,0.993,0.341,0.961,0.145,0.349,500,0.674,0.744,0.369,[0.63; 0.71],[0.70; 0.79],[0.30; 0.44]

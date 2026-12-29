@@ -1,0 +1,6 @@
+measure,estimate,ci95
+any digital requirement: corrected minus human sample alone (points),0.1,-2.8 to 3.0
+"width of the 95% interval, any digital requirement: human sample alone",5.7,
+"width of the 95% interval, any digital requirement: model corrected",4.1,
+effective sample size of the gold standard (Kish),271.5,
+"split-half check (1,000 splits by stratum): corrected on one half minus human on the other, mean",0.12,root mean squared error 2.2

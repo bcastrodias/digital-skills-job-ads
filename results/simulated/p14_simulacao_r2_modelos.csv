@@ -1,0 +1,23 @@
+﻿recorte,medida,valor
+300 anúncios (SIMULAÇÃO: ANOTADORES DE OUTROS MODELOS),anúncios,300
+300 anúncios (SIMULAÇÃO: ANOTADORES DE OUTROS MODELOS),mesmo nível entre os dois ANOTADORES DE OUTROS MODELOS (%),93.7
+300 anúncios (SIMULAÇÃO: ANOTADORES DE OUTROS MODELOS),kappa entre os dois ANOTADORES DE OUTROS MODELOS,0.902
+300 anúncios (SIMULAÇÃO: ANOTADORES DE OUTROS MODELOS),"Qwen = referência simulada, simples (%)",95.0
+300 anúncios (SIMULAÇÃO: ANOTADORES DE OUTROS MODELOS),"Qwen = referência simulada, ponderado (%)",94.8
+300 anúncios (SIMULAÇÃO: ANOTADORES DE OUTROS MODELOS),"% digital, estimativa direta pela referência simulada",39.1 (35.0 a 43.8)
+300 anúncios (SIMULAÇÃO: ANOTADORES DE OUTROS MODELOS),"% digital, Qwen bruto na mesma amostra",41.2 (36.9 a 46.1)
+300 anúncios (SIMULAÇÃO: ANOTADORES DE OUTROS MODELOS),"% digital, Qwen corrigido pela calibração dos 500 (humanos)",37.8 (33.4 a 43.1)
+300 anúncios (SIMULAÇÃO: ANOTADORES DE OUTROS MODELOS),corrigido − direta (pontos),-1.3 (-5.3 a 3.0)
+150 anúncios sem o anotador B (o próprio Qwen),anúncios,150
+150 anúncios sem o anotador B (o próprio Qwen),mesmo nível entre os dois ANOTADORES DE OUTROS MODELOS (%),94.0
+150 anúncios sem o anotador B (o próprio Qwen),kappa entre os dois ANOTADORES DE OUTROS MODELOS,0.904
+150 anúncios sem o anotador B (o próprio Qwen),"Qwen = referência simulada, simples (%)",96.7
+150 anúncios sem o anotador B (o próprio Qwen),"Qwen = referência simulada, ponderado (%)",95.7
+150 anúncios sem o anotador B (o próprio Qwen),"% digital, estimativa direta pela referência simulada",39.1 (32.4 a 46.6)
+150 anúncios sem o anotador B (o próprio Qwen),"% digital, Qwen bruto na mesma amostra",42.4 (34.4 a 51.1)
+150 anúncios sem o anotador B (o próprio Qwen),"% digital, Qwen corrigido pela calibração dos 500 (humanos)",39.0 (31.5 a 47.2)
+150 anúncios sem o anotador B (o próprio Qwen),corrigido − direta (pontos),-0.2 (-4.5 a 5.3)
+sentido contrário,% digital nos 500: direta HUMANA,34.9
+sentido contrário,% digital nos 500: Qwen bruto,38.4
+sentido contrário,% digital nos 500: Qwen corrigido pela calibração dos 300 simulados,36.8
+árbitro (outro modelo),disputas decididas,19

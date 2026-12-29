@@ -1,0 +1,17 @@
+# Core (evaluation, dictionary, queue)
+pandas
+numpy
+scipy
+scikit-learn
+krippendorff
+# First stage (calls the model API)
+openai
+# ESCO comparison
+spacy
+nltk
+# Occupation coder and context tagger (only for src/occupation/biencoder.py and src/robustness/context_tagger.py)
+torch
+transformers
+sentence-transformers
+datasets
+accelerate

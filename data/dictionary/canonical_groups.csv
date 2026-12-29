@@ -1,0 +1,3273 @@
+canonical,group
+.NET,IT01
+2G,IT11
+3CX,IT11
+3G,IT11
+4G/LTE,IT11
+5 Porquês,NAO_DIGITAL
+5G,IT11
+5S,NAO_DIGITAL
+5W2H,NAO_DIGITAL
+6S,NAO_DIGITAL
+8D,NAO_DIGITAL
+99Food,LOGOP
+9Box,NAO_DIGITAL
+A3 (solução de problemas),NAO_DIGITAL
+A52,IT10
+ABA (terapia),NAO_DIGITAL
+ABAP,IT01
+ABB,AUTIND
+ABENDI,NAO_DIGITAL
+ABFW,NAO_DIGITAL
+ABM,NAO_DIGITAL
+ABNT,NAO_DIGITAL
+ABS,NAO_DIGITAL
+ACL,IT09
+ACL Analytics,IT04
+ACM,NAO_DIGITAL
+ADP,IT10
+ADVBOX,IT10
+ADVPL,IT01
+AET,NAO_DIGITAL
+AGV,NAO_DIGITAL
+AI,DEPENDE
+AIMMS,IT05
+AMI,IT11
+ANBIMA,NAO_DIGITAL
+ANEEL,NAO_DIGITAL
+ANS,NAO_DIGITAL
+ANSYS,CAD3D
+ANTT,NAO_DIGITAL
+ANVISA,NAO_DIGITAL
+AP,DEPENDE
+APH,NAO_DIGITAL
+API,IT07
+API Gateway,IT06
+API REST,IT02
+APIs,IT07
+APIs REST,IT02
+APPCC,NAO_DIGITAL
+APQP,NAO_DIGITAL
+APR,NAO_DIGITAL
+"AR (contas a receber, ERP)",IT10
+ART,NAO_DIGITAL
+AS-i,AUTIND
+ASHRAE,NAO_DIGITAL
+ASME,NAO_DIGITAL
+ASO,NAO_DIGITAL
+ASP (certificação de segurança),NAO_DIGITAL
+ASTM,NAO_DIGITAL
+ATS,IT10
+AVCB,NAO_DIGITAL
+AVEVA E3D,CAD3D
+AVEVA PDMS,CAD3D
+AWB,NAO_DIGITAL
+AWS,IT06
+AWS D1.1,NAO_DIGITAL
+AWS EC2,IT06
+AWS Glue,IT03
+AWS Lambda,IT06
+AWS S3,IT06
+AWS SQS,IT06
+Acabamento,NAO_DIGITAL
+Accera,LOGOP
+Access,IT03
+Access point,IT11
+Access points,IT11
+Acesso por corda,NAO_DIGITAL
+Acesso remoto,IT11
+Acronis,IT06
+Acrílico,NAO_DIGITAL
+Active Directory,IT11
+ActiveCampaign,MRKT
+Acuidade visual,NAO_DIGITAL
+Administração,NAO_DIGITAL
+Adobe (pacote criativo),DSGNG
+Adobe Acrobat,PRODB
+Adobe Express,DSGNG
+Adobe Firefly,GENAI
+Adobe InDesign,DSGNG
+Adobe Premiere,DSGNG
+Adobe XD,DSGN
+Adquirentes de cartão,NAO_DIGITAL
+After Effects,DSGNG
+Agendor,IT10
+Agisoft Metashape,CAD3D
+Agitadores,NAO_DIGITAL
+Ahgora,IT10
+Ahreas,IT10
+Ahrefs,MRKT
+Airbnb,LOGOP
+Airflow,IT03
+Ajustagem mecânica,NAO_DIGITAL
+Alarme,IT11
+Alarme de incêndio,NAO_DIGITAL
+Alarmes,IT11
+Alelo,NAO_DIGITAL
+Algoritmos,IT01
+Alibaba,LOGOP
+Alicate amperímetro,NAO_DIGITAL
+Alicate de crimpagem,IT11
+Alicates,NAO_DIGITAL
+Alinhador,NAO_DIGITAL
+Alinhamento a laser,NAO_DIGITAL
+Allen-Bradley,AUTIND
+Alterdata,FISC
+Alteryx,IT04
+Altus,AUTIND
+Alumínio,NAO_DIGITAL
+Alura,IT10
+Alvenaria,NAO_DIGITAL
+Amazon,LOGOP
+Amazon Ads,MRKT
+Amazon QuickSight,IT04
+Amazon Redshift,IT03
+Americanas,LOGOP
+Amperímetro,NAO_DIGITAL
+Amplificadores,IT11
+Amplitude,MRKT
+Analisadores de energia,NAO_DIGITAL
+Analisadores lógicos,NAO_DIGITAL
+Analytics,IT04
+Andaimes,NAO_DIGITAL
+Android,DEPENDE
+Angular,IT02
+Anilox,NAO_DIGITAL
+Anota AI,LOGOP
+Ansible,IT06
+Antenas,IT11
+Anthropic,GENAI
+Antifurto,NAO_DIGITAL
+Antivírus,IT09
+AnyDesk,IT11
+AnyMarket,LOGOP
+Análise SWOT,NAO_DIGITAL
+Análise de dados,DEPENDE
+Análise de falhas,NAO_DIGITAL
+Análise de incidentes,NAO_DIGITAL
+Análise de pH,NAO_DIGITAL
+Análise de riscos,NAO_DIGITAL
+Análise e desenvolvimento de sistemas,NAO_DIGITAL
+Análise termogravimétrica,NAO_DIGITAL
+Análises clínicas,NAO_DIGITAL
+Análises físico-químicas de água,NAO_DIGITAL
+Anúncios pagos,MRKT
+Apache,IT06
+Apache NiFi,IT13
+Apalpador,NAO_DIGITAL
+Aparador de grama,NAO_DIGITAL
+Apdata,IT10
+Apex (Salesforce),IT01
+Aplicativo corporativo,PRODB
+Aplicativo da empresa,PRODB
+Aplicativo de coleta de dados,LOGOP
+Aplicativo de entregas,LOGOP
+Aplicativo de vendas,IT10
+Aplicativos,PRODB
+Aplicação de adesivos,NAO_DIGITAL
+Apoio Cotações,LOGOP
+Apollo,IT10
+App Store,IT02
+App de PDV (trade),LOGOP
+AppSheet,IT13
+Appium,IT08
+Apple,DEPENDE
+Ar-condicionado,NAO_DIGITAL
+Ar-condicionado VRV/VRF,NAO_DIGITAL
+Ar-condicionado built-in,NAO_DIGITAL
+Ar-condicionado inverter,NAO_DIGITAL
+Ar-condicionado piso-teto,NAO_DIGITAL
+Ar-condicionado self contained,NAO_DIGITAL
+Ar-condicionado split,NAO_DIGITAL
+Ar-condicionado splitão,NAO_DIGITAL
+Arame cobreado,NAO_DIGITAL
+Arame tubular,NAO_DIGITAL
+ArcGIS,CAD3D
+Archer,IT09
+Archicad,CAD3D
+Arduino,IT01
+ArgoCD,IT06
+Ariba,IT10
+Arla 32,NAO_DIGITAL
+Arquitetura e urbanismo,NAO_DIGITAL
+Artia,IT12
+Articulate,DSGNG
+ArtiosCAD,CAD3D
+Aruba,IT11
+Asaas,IT10
+Asana,IT12
+Aspirador de pó,NAO_DIGITAL
+Aspire,AUTIND
+Assectra,PRODB
+Assinatura eletrônica,PRODB
+Assistentes virtuais (Alexa),NAO_DIGITAL
+Asterisk,IT11
+Astrea,IT10
+Atende Direito,IT10
+Atendimento ao cliente,NAO_DIGITAL
+Atendimento por chat,PRODB
+Atendimento por voz,NAO_DIGITAL
+Athenas,IT10
+AtivMob,LOGOP
+Ativo fixo,IT10
+Atlas NextGen,PRODB
+Atuadores,NAO_DIGITAL
+Atualização de softwares,IT11
+Audaces,CAD3D
+Auditoria de TI,IT09
+Auditoria interna,NAO_DIGITAL
+AutoCAD,CAD3D
+AutoCAD Electrical,CAD3D
+AutoCAD Plant 3D,CAD3D
+AutoGen,GENAI
+Autoclave,NAO_DIGITAL
+Autodesk,CAD3D
+Autodesk Alias,CAD3D
+Autodesk Construction Cloud,CAD3D
+Autodesk Inventor,CAD3D
+Autodoc,PRODB
+Autojur,IT10
+Automação,DEPENDE
+Automação comercial,LOGOP
+Automação de bombas de combustível,NAO_DIGITAL
+Automação de marketing,MRKT
+Automação de portões,NAO_DIGITAL
+Automação industrial,NAO_DIGITAL
+Automação predial,NAO_DIGITAL
+Automação residencial,NAO_DIGITAL
+Autotrac,LOGOP
+Auvo,IT10
+Auxiliar de enfermagem,NAO_DIGITAL
+Avaliação antropométrica,NAO_DIGITAL
+Avaliação de LLMs,GENAI
+Avaliação nutricional,NAO_DIGITAL
+Avantio,IT10
+Avec,IT10
+Axis,NAO_DIGITAL
+Azure,IT06
+Azure AI,GENAI
+Azure DevOps,IT06
+Azure OpenAI,GENAI
+Azure Service Bus,IT07
+Aço carbono,NAO_DIGITAL
+Aço inox,NAO_DIGITAL
+B3,NAO_DIGITAL
+BACEN,NAO_DIGITAL
+BACnet,NAO_DIGITAL
+BANT,NAO_DIGITAL
+BDD,IT08
+BDI,NAO_DIGITAL
+BEC,PRODB
+BEES,LOGOP
+BER,IT11
+BGP,IT11
+BI,IT04
+BIM,CAD3D
+BIMcollab,CAD3D
+BIOS,IT11
+BL (Bill of Lading),NAO_DIGITAL
+BLL,PRODB
+BLS,NAO_DIGITAL
+BMS,NAO_DIGITAL
+BNC,PRODB
+BNCC,NAO_DIGITAL
+BO,DEPENDE
+BOLT,PRODB
+BOM (lista de materiais),NAO_DIGITAL
+BPM,IT14
+BPMN,IT14
+BR GAAP,NAO_DIGITAL
+BRMED,IT10
+BSAC,PRODB
+BSC,NAO_DIGITAL
+Back-end,IT02
+Backbone,IT11
+Backhaul,IT11
+Backup,IT06
+Bacula,IT06
+Baixa tensão,NAO_DIGITAL
+Balancim,NAO_DIGITAL
+Balança analítica,NAO_DIGITAL
+Balanças,DEPENDE
+Balanças dosadoras,NAO_DIGITAL
+Balanço patrimonial,NAO_DIGITAL
+Banco de dados,IT03
+Banco do Brasil,PRODB
+BancoDoc,PRODB
+Bancos de baterias,NAO_DIGITAL
+Banda larga,IT11
+Banho e tosa,NAO_DIGITAL
+Bash,IT13
+Batch,DEPENDE
+Batedeiras,NAO_DIGITAL
+Bateria,NAO_DIGITAL
+Baterias,NAO_DIGITAL
+Baterias tracionárias,NAO_DIGITAL
+Bekum,NAO_DIGITAL
+Belle,IT10
+Benner,IT10
+Betha,IT10
+Betoneira,NAO_DIGITAL
+BiPAP,NAO_DIGITAL
+Bico de confeitar,NAO_DIGITAL
+Big Five,NAO_DIGITAL
+Big data,IT03
+BigQuery,IT03
+Bihler,NAO_DIGITAL
+Bimer,IT10
+Bioestimuladores,NAO_DIGITAL
+Bioestimuladores de colágeno,NAO_DIGITAL
+Biomedicina,NAO_DIGITAL
+Bionexo,LOGOP
+Bioquímica,NAO_DIGITAL
+Biossegurança,NAO_DIGITAL
+BitLocker,IT09
+Bitbucket,IT06
+Bitrix24,IT10
+Bizagi,IT14
+Bizneo,IT10
+Blazor,IT02
+Blender,CAD3D
+Bling,IT10
+Blip,IT10
+Bluesoft,IT10
+Bluetooth (BLE),IT02
+Boa Vista SCPC,PRODB
+Boas práticas de fabricação,NAO_DIGITAL
+Boas práticas de laboratório,NAO_DIGITAL
+Bobath,NAO_DIGITAL
+Boletos,NAO_DIGITAL
+Bombas,NAO_DIGITAL
+Bombas de infusão,NAO_DIGITAL
+Bombas de vácuo,NAO_DIGITAL
+Booking,LOGOP
+Bootstrap,IT02
+Botmaker,IT10
+Brasagem,NAO_DIGITAL
+Brasíndice,NAO_DIGITAL
+Brigada de emergência,NAO_DIGITAL
+Brigada de incêndio,NAO_DIGITAL
+Brocas,NAO_DIGITAL
+Brudam,LOGOP
+Bsoft,LOGOP
+Buonny,LOGOP
+Buzzmonitor,MRKT
+C,IT01
+C#,IT01
+C-Pro I,NAO_DIGITAL
+C/C++,IT01
+C5,DEPENDE
+CA-300,NAO_DIGITAL
+CAC,NAO_DIGITAL
+CAD,CAD3D
+CAD 3D,CAD3D
+CAD/CAM,AUTIND
+CAG (água gelada),NAO_DIGITAL
+CAGED,FISC
+CAM,AUTIND
+CAN (protocolo),AUTIND
+CAN Bus,NAO_DIGITAL
+CANalyzer,AUTIND
+CANape,AUTIND
+CAPA,NAO_DIGITAL
+CAPEX,NAO_DIGITAL
+CAPM,NAO_DIGITAL
+CAR (controle de acessos),IT09
+CASB,IT09
+CAT,NAO_DIGITAL
+CATIA,CAD3D
+CBC,NAO_DIGITAL
+CBHPM,NAO_DIGITAL
+CBS,NAO_DIGITAL
+CBSP,NAO_DIGITAL
+CC-Link,AUTIND
+CC-e,FISC
+CCM,DEPENDE
+CCNA,IT11
+CCNP,IT11
+CCQ,NAO_DIGITAL
+CCT,NAO_DIGITAL
+CDP,NAO_DIGITAL
+CE Mercante,FISC
+CEH,IT09
+CEO (fibra óptica),IT11
+CEP (Controle Estatístico de Processo),NAO_DIGITAL
+CETESB,NAO_DIGITAL
+CFOP,NAO_DIGITAL
+CFT,NAO_DIGITAL
+CFTV,IT11
+CFTV IP,IT11
+CGNAT,IT11
+CHA (competências),NAO_DIGITAL
+CHC Copre,CAD3D
+CI/CD,IT06
+CIAP,FISC
+CICS,IT01
+CIGAM,IT10
+CIJ,NAO_DIGITAL
+CIOT,FISC
+CIP,NAO_DIGITAL
+CIPA,NAO_DIGITAL
+CIS (benchmarks),IT09
+CIS Controls,IT09
+CISA,IT09
+CISM,IT09
+CISSP,IT09
+CLCB,NAO_DIGITAL
+CLP,AUTIND
+CLT,NAO_DIGITAL
+CM (sistema),DEPENDE
+CMAS,NAO_DIGITAL
+CMC,NAO_DIGITAL
+CMDB,IT11
+CME,NAO_DIGITAL
+CMFlex,IT10
+CMMI,IT12
+CMMS,IT10
+CMNET,IT10
+CMS,DEPENDE
+CMV,NAO_DIGITAL
+CMYK,DSGNG
+CNAB,NAO_DIGITAL
+CNC,DEPENDE
+CNH,NAO_DIGITAL
+CNH A,NAO_DIGITAL
+CNH B,NAO_DIGITAL
+CNH C,NAO_DIGITAL
+CNH D,NAO_DIGITAL
+CNH categoria AB,NAO_DIGITAL
+CNH categoria D,NAO_DIGITAL
+CNH categoria E,NAO_DIGITAL
+CNIS,PRODB
+CNV,NAO_DIGITAL
+CO2 (gás de solda),NAO_DIGITAL
+COBIT,IT12
+COBOL,IT01
+CODESYS,AUTIND
+COFINS,NAO_DIGITAL
+COMOS,CAD3D
+COMPETE-ES,NAO_DIGITAL
+CONFIAS,NAO_DIGITAL
+COP (limpeza),NAO_DIGITAL
+CORE,NAO_DIGITAL
+COSO,NAO_DIGITAL
+CPA (métrica de mídia),MRKT
+CPA-10,NAO_DIGITAL
+CPA-20,NAO_DIGITAL
+CPAP,NAO_DIGITAL
+CPC,NAO_DIGITAL
+CPJ,IT10
+CPL (métrica de mídia),MRKT
+CPLEX,IT05
+CPOS,NAO_DIGITAL
+CPP (compras),NAO_DIGITAL
+CRBM,NAO_DIGITAL
+CRC,NAO_DIGITAL
+CRECI,NAO_DIGITAL
+CREF,NAO_DIGITAL
+CREFITO,NAO_DIGITAL
+CRF,NAO_DIGITAL
+CRISC,IT09
+CRM,IT10
+CRM Analytics,IT04
+CRM/ERP,IT10
+CRMV,NAO_DIGITAL
+CRN,NAO_DIGITAL
+CRO,NAO_DIGITAL
+CRP (planejamento de capacidade),NAO_DIGITAL
+CRQ,NAO_DIGITAL
+CRT,NAO_DIGITAL
+CRTR,NAO_DIGITAL
+CSAT,NAO_DIGITAL
+CSCP,NAO_DIGITAL
+CSI (Kubernetes),IT06
+CSLL,NAO_DIGITAL
+CSOSN,NAO_DIGITAL
+CSP (licenciamento Microsoft),NAO_DIGITAL
+CSRF,NAO_DIGITAL
+CSS,IT02
+CSSLP,IT09
+CST (tributário),NAO_DIGITAL
+CSV,IT04
+CT-e,FISC
+CTO (fibra óptica),IT11
+CTR,MRKT
+CV CRM,IT10
+CVM,NAO_DIGITAL
+CVSS,IT09
+Cabeamento estruturado,IT11
+Cabine primária,NAO_DIGITAL
+Cabo CAT5e,IT11
+Cabo CAT6,IT11
+Cabo UTP,IT11
+Cabo coaxial,IT11
+Cabo console,IT11
+Cabo drop,IT11
+Cabos,DEPENDE
+Cabos de conexão,NAO_DIGITAL
+Cabos elétricos,NAO_DIGITAL
+Cadastro de exames,NAO_DIGITAL
+Cadinho de estanhação,NAO_DIGITAL
+Cadison,CAD3D
+Caixa,NAO_DIGITAL
+Calandra,NAO_DIGITAL
+Caldeiraria,NAO_DIGITAL
+Caldeiras,NAO_DIGITAL
+Calibradores,NAO_DIGITAL
+Cambridge,NAO_DIGITAL
+Caminhão,NAO_DIGITAL
+Canaletas,NAO_DIGITAL
+Cancelas,NAO_DIGITAL
+Canhoto digital,LOGOP
+Canva,DSGNG
+Canva AI,GENAI
+Canvas,DEPENDE
+CapCut,DSGNG
+Captor,IT10
+Cardiologia,NAO_DIGITAL
+Carga de fluido refrigerante,NAO_DIGITAL
+Cargas indivisíveis,NAO_DIGITAL
+Carpintaria,NAO_DIGITAL
+Carregadores,NAO_DIGITAL
+Carrier,NAO_DIGITAL
+Carrinhos,NAO_DIGITAL
+Cassete (ar-condicionado),NAO_DIGITAL
+Catho,IT10
+Catracas,NAO_DIGITAL
+Catálogo eletrônico de peças,PRODB
+Celular,DEPENDE
+Centro de controle de motores (CCM),NAO_DIGITAL
+Centro de torneamento,NAO_DIGITAL
+Centro de usinagem,NAO_DIGITAL
+Ceras automotivas,NAO_DIGITAL
+Cerca elétrica,NAO_DIGITAL
+Certificado de origem,NAO_DIGITAL
+Certificado digital,PRODB
+Certificador de cabos,IT11
+Certificate Services,IT06
+Certificação ANCORD,NAO_DIGITAL
+Certificação Azure AI-102,GENAI
+Certificação CEA,NAO_DIGITAL
+Certificação EDGE,NAO_DIGITAL
+Certificação FBTS,NAO_DIGITAL
+Certificação Microsoft AI-900,IT05
+Certificação Microsoft AZ-204,IT06
+Certificação Microsoft Azure AI,GENAI
+Certificação Microsoft MD-100,IT11
+Certificação Microsoft MD-101,IT11
+Certificação Microsoft MD-102,IT11
+Certificação Microsoft MS-900,IT11
+Certificação Microsoft SC-900,IT09
+Certificação de cabeamento,IT11
+Cesto aéreo,NAO_DIGITAL
+Challenger Sale,NAO_DIGITAL
+Chapa (cozinha),NAO_DIGITAL
+Chapa galvanizada,NAO_DIGITAL
+Char broiler,NAO_DIGITAL
+ChatGPT,GENAI
+Chatbot,IT13
+Chatbots,IT13
+Check Point,IT09
+Checklist,NAO_DIGITAL
+Checklist Fácil,PRODB
+Checklists,NAO_DIGITAL
+Chiller,NAO_DIGITAL
+Chillers,NAO_DIGITAL
+Churn,NAO_DIGITAL
+Cilia,PRODB
+Cilindro (panificação),NAO_DIGITAL
+Cilindros pneumáticos e hidráulicos,NAO_DIGITAL
+Circuitos elétricos,NAO_DIGITAL
+Cisco,IT11
+Citrix,IT06
+Civil 3D,CAD3D
+Ciência da computação,NAO_DIGITAL
+Ciência de dados,IT05
+Claude,GENAI
+Claude Code,GENAI
+Clean Architecture,IT07
+Clean code,IT07
+ClickUp,IT12
+Clicksign,PRODB
+Climatização,NAO_DIGITAL
+Clinicorp,IT10
+Clint,IT10
+Close-Up,NAO_DIGITAL
+Cloud,IT06
+Cloud Run,IT06
+CloudCompare,CAD3D
+CloudWatch,IT06
+Cloudflare,IT09
+Coaching,NAO_DIGITAL
+Coagulação,NAO_DIGITAL
+Coala,LOGOP
+Coberturas,NAO_DIGITAL
+Cobli,LOGOP
+Cobrança,NAO_DIGITAL
+Cobre,NAO_DIGITAL
+Codex (OpenAI),GENAI
+Codificadoras,NAO_DIGITAL
+Coladeira de borda,NAO_DIGITAL
+Colagem,NAO_DIGITAL
+Cold call,NAO_DIGITAL
+Coleta de amostras biológicas,NAO_DIGITAL
+Coletor de dados,LOGOP
+Colibri,LOGOP
+Coloração capilar,NAO_DIGITAL
+Colorimetria,NAO_DIGITAL
+Comandos de injetoras,NAO_DIGITAL
+Comandos elétricos,NAO_DIGITAL
+Comissionamento,NAO_DIGITAL
+CompTIA,IT11
+CompTIA A+,IT11
+CompTIA Network+,IT11
+CompTIA Security+,IT09
+CompTrade,PRODB
+Compartilhamento de arquivos em nuvem,PRODB
+Compensado,NAO_DIGITAL
+ComplyWorks,PRODB
+ComprasNet,PRODB
+Compressores,NAO_DIGITAL
+Computador de bordo,LOGOP
+Computadores industriais,NAO_DIGITAL
+Computação gráfica,CAD3D
+Comunicação aumentativa e alternativa,NAO_DIGITAL
+Concentrador de oxigênio,NAO_DIGITAL
+Conciliação bancária,NAO_DIGITAL
+Condensadoras,NAO_DIGITAL
+Conecta (plataforma de chamados),PRODB
+Conectividade,IT11
+Conectividade Social,FISC
+Conectores,NAO_DIGITAL
+Conectores DIN 7/16,IT11
+Conectores ópticos,IT11
+Conectorização de fibra óptica,IT11
+Conexos,IT10
+Confeitaria,NAO_DIGITAL
+Configurador de Tributos (Protheus),IT10
+Configuração de equipamentos de TI,IT11
+Confluence,IT14
+ConnectStore,LOGOP
+Consinco,IT10
+Construmanager,IT10
+Construpoint,IT10
+Construção civil,NAO_DIGITAL
+Consumidor.gov,PRODB
+Conta Azul,IT10
+Contabilidade,NAO_DIGITAL
+Containers,IT06
+Contas a pagar,NAO_DIGITAL
+Contas a receber,NAO_DIGITAL
+Contatores,NAO_DIGITAL
+Contimatic,FISC
+Contmatic,FISC
+Control iD,NAO_DIGITAL
+ControlNet,AUTIND
+Controladoras Wi-Fi,IT11
+Controladores,NAO_DIGITAL
+Controladores de temperatura,NAO_DIGITAL
+Controle de acesso,IT11
+Controle de estoque,NAO_DIGITAL
+Controle de qualidade,NAO_DIGITAL
+Controle dimensional,NAO_DIGITAL
+Conversores de mídia,IT11
+Copilot,GENAI
+Copywriting,MRKT
+CorelDRAW,DSGNG
+Correias,NAO_DIGITAL
+Correias transportadoras,NAO_DIGITAL
+Correios,NAO_DIGITAL
+Cortadeira,NAO_DIGITAL
+Cortador de grama,NAO_DIGITAL
+Corte,NAO_DIGITAL
+Corte Certo,CAD3D
+Corte a laser,NAO_DIGITAL
+Corte de chapas,NAO_DIGITAL
+Corte de tecidos,NAO_DIGITAL
+Corte plasma,NAO_DIGITAL
+Cost breakdown,NAO_DIGITAL
+Costura,NAO_DIGITAL
+Costura industrial,NAO_DIGITAL
+Coupa,IT10
+CrefazOn,PRODB
+Creo,CAD3D
+CrewAI,GENAI
+Criolipólise,NAO_DIGITAL
+Criptografia,IT09
+Cromatografia,NAO_DIGITAL
+Cromatografia gasosa,NAO_DIGITAL
+Cromia,NAO_DIGITAL
+Cross training,NAO_DIGITAL
+CrowdStrike,IT09
+Crystal Reports,IT04
+Curativos,NAO_DIGITAL
+Curso de eletricista,NAO_DIGITAL
+Curso de transporte coletivo de passageiros,NAO_DIGITAL
+Curso de vigilante,NAO_DIGITAL
+Cursor,GENAI
+Curva ABC,NAO_DIGITAL
+Curva S,NAO_DIGITAL
+Customer Success,NAO_DIGITAL
+Cyflex S900,NAO_DIGITAL
+CypCut,AUTIND
+Cypress,IT08
+Câmara quente,NAO_DIGITAL
+Câmaras frias,NAO_DIGITAL
+Câmbio,NAO_DIGITAL
+Câmeras IP,IT11
+Câmeras de ré,NAO_DIGITAL
+Câmeras de segurança,IT11
+Célula de carga,NAO_DIGITAL
+Código Q,NAO_DIGITAL
+Código de barras,LOGOP
+D-Guard,NAO_DIGITAL
+DANFE,FISC
+DAPI,FISC
+DARE,FISC
+DARF,FISC
+DAS,NAO_DIGITAL
+DAX,IT04
+DB2,IT03
+DBE,FISC
+DBM,PRODB
+DBS (DMS),IT10
+DCF,FISC
+DCS (rede HFC),IT11
+DCTF,FISC
+DCTFWeb,FISC
+DDA,NAO_DIGITAL
+DDD,IT07
+DDS,NAO_DIGITAL
+DDoS,IT09
+DEC Municipal,FISC
+DEFIS,FISC
+DER,NAO_DIGITAL
+DES,FISC
+DET,FISC
+DFS,IT06
+DHCP,IT11
+DHL,NAO_DIGITAL
+DI,FISC
+DIALux,CAD3D
+DIFAL,NAO_DIGITAL
+DIME,FISC
+DIMOB,FISC
+DIO,IT11
+DIPAM,FISC
+DIRBI,FISC
+DIRF,FISC
+DISC,NAO_DIGITAL
+DJE,PRODB
+DLP,IT09
+DMAIC,NAO_DIGITAL
+DMED,FISC
+DMR (radiocomunicação),IT11
+DMS,IT10
+DMS (concessionária),IT10
+DNIT,NAO_DIGITAL
+DNS,IT11
+DOD (impressão industrial),NAO_DIGITAL
+DOS (procedimento de concessionária),NAO_DIGITAL
+DPO,DEPENDE
+DRE,NAO_DIGITAL
+DRP (planejamento de distribuição),NAO_DIGITAL
+DSC (calorimetria),NAO_DIGITAL
+DSS,DEPENDE
+DU-E,FISC
+DUIMP,FISC
+DVR/NVR,NAO_DIGITAL
+DWDM,IT11
+DXF,CAD3D
+DaVinci Resolve,DSGNG
+Dacta,IT10
+Dagster,IT03
+Dahua,NAO_DIGITAL
+Daikin,NAO_DIGITAL
+Danfoss,NAO_DIGITAL
+Dapper,IT01
+Darktrace,IT09
+Dart,IT02
+Dash,IT04
+Dashboards,IT04
+Data center,IT06
+Data lake,IT03
+Data warehouse,IT03
+Databook,NAO_DIGITAL
+Databricks,IT03
+Datacenter,IT06
+Datacom,IT11
+Datadog,IT06
+Dataform,IT03
+Dataloggers,NAO_DIGITAL
+Datamace,IT10
+DeSTDA,FISC
+DeWalt,NAO_DIGITAL
+Decantadores,NAO_DIGITAL
+Deep learning,IT05
+Degust,IT10
+Dell,IT11
+Delphi,IT01
+Departamento pessoal,NAO_DIGITAL
+Depilação a laser,NAO_DIGITAL
+Desengrosso,NAO_DIGITAL
+Desenho técnico mecânico,NAO_DIGITAL
+Desenvolvimento mobile,IT02
+Desenvolvimento web,IT02
+Design,DEPENDE
+Design patterns,IT07
+Design thinking,NAO_DIGITAL
+Desigo,NAO_DIGITAL
+Detran,PRODB
+DevOps,IT06
+DevSecOps,IT06
+DevTools,IT02
+DeviceNet,AUTIND
+Dexion,FISC
+Diagnóstico,DEPENDE
+Diagnóstico de falhas,DEPENDE
+Diagrama de Ishikawa,NAO_DIGITAL
+Diferencial (mecânica),NAO_DIGITAL
+Digicon,NAO_DIGITAL
+Digifort,NAO_DIGITAL
+Digisac,IT10
+Digitalização de documentos,PRODB
+Digitação,PRODB
+Direito,NAO_DIGITAL
+Direito civil,NAO_DIGITAL
+Direção defensiva,NAO_DIGITAL
+Disaster recovery,IT06
+Discador,PRODB
+Discord,PRODB
+Disjuntores,NAO_DIGITAL
+Dispositivos de proteção,NAO_DIGITAL
+Dito,IT10
+Django,IT02
+DoE (planejamento de experimentos),NAO_DIGITAL
+Dobra,NAO_DIGITAL
+Dobradeira,NAO_DIGITAL
+Dobradeira CNC,NAO_DIGITAL
+Dobradiças,NAO_DIGITAL
+Docker,IT06
+Doctoralia,PRODB
+DocuSign,PRODB
+Documentação técnica,NAO_DIGITAL
+Domínio,FISC
+Domínio Sistemas,FISC
+Dosadora,NAO_DIGITAL
+Draw.io,IT14
+Drawback,NAO_DIGITAL
+Drenagem linfática,NAO_DIGITAL
+Drivers,IT11
+Drone,NAO_DIGITAL
+Dropbox,PRODB
+Dry coolers,NAO_DIGITAL
+Drywall,NAO_DIGITAL
+Durômetro,NAO_DIGITAL
+DynamoDB,IT03
+Dynatrace,IT06
+E-comex,IT10
+E-commerce,LOGOP
+E-mail,PRODB
+E-mail POP,IT11
+E-mail marketing,MRKT
+E-procurement,IT10
+EAD,DEPENDE
+EAD Plataforma,IT10
+EAM,IT10
+EAR na CNH,NAO_DIGITAL
+EBS,NAO_DIGITAL
+ECD,FISC
+ECF,FISC
+ECG,NAO_DIGITAL
+ECO (sistema omnichannel),LOGOP
+ECS (cloud),IT06
+ECU (módulo eletrônico),NAO_DIGITAL
+EDI,IT07
+EDR,IT09
+EDR/XDR,IT09
+EEG,NAO_DIGITAL
+EFD-Contribuições,FISC
+EFD-Reinf,FISC
+EHS,NAO_DIGITAL
+ELB,IT06
+ELK Stack,IT06
+EMC (compatibilidade eletromagnética),NAO_DIGITAL
+EMSYS,IT10
+EPC,NAO_DIGITAL
+EPI,NAO_DIGITAL
+EPLAN,CAD3D
+EPQR,LOGOP
+ERP,IT10
+ERP/CRM,IT10
+ESD,NAO_DIGITAL
+ESG,NAO_DIGITAL
+ESL,LOGOP
+ESP32,IT01
+ETD,NAO_DIGITAL
+ETE,NAO_DIGITAL
+ETL,IT03
+EVO,IT10
+Easy (ERP),IT10
+EasyJur,IT10
+Eberick,CAD3D
+Eclética,LOGOP
+Econet,FISC
+Edgecam,AUTIND
+Editor de textos,PRODB
+Edição de vídeo,DSGNG
+Educação física,NAO_DIGITAL
+Edusense,IT10
+Elasticsearch,IT03
+Elastiqueira,NAO_DIGITAL
+Elementor,IT02
+Elementos de máquinas,NAO_DIGITAL
+Eletricidade industrial,NAO_DIGITAL
+Eletricista de redes de distribuição,NAO_DIGITAL
+Eletrocalhas,NAO_DIGITAL
+Eletrodutos,NAO_DIGITAL
+Eletroeletrônica,NAO_DIGITAL
+Eletroerosão,NAO_DIGITAL
+Eletroerosão a fio,NAO_DIGITAL
+Eletroestimulação muscular,NAO_DIGITAL
+Eletromecânica,NAO_DIGITAL
+Eletroterapia,NAO_DIGITAL
+Eletrotécnica,NAO_DIGITAL
+Eletrônica,NAO_DIGITAL
+Eletrônica de potência,NAO_DIGITAL
+ElevenLabs,GENAI
+Elipse,AUTIND
+Ella GreenLegis,PRODB
+Elétrica,NAO_DIGITAL
+Elétrica automotiva,NAO_DIGITAL
+Elétrica básica,NAO_DIGITAL
+Embalagem,NAO_DIGITAL
+Embeddings,GENAI
+Emissão de boletos,NAO_DIGITAL
+Emissão de notas fiscais,NAO_DIGITAL
+Empilhadeira,NAO_DIGITAL
+Empilhadeira retrátil,NAO_DIGITAL
+Empilhadeiras Linde,NAO_DIGITAL
+Empilhadeiras Yale,NAO_DIGITAL
+Empilhadeiras a combustão,NAO_DIGITAL
+Empregador Web,FISC
+Encargos trabalhistas,NAO_DIGITAL
+Enceradeira,NAO_DIGITAL
+Encoders,NAO_DIGITAL
+Endereçamento IP,IT11
+Endermologia,NAO_DIGITAL
+Energia solar,NAO_DIGITAL
+Enfermagem,NAO_DIGITAL
+Enfesto,NAO_DIGITAL
+Engeman,IT10
+Engenharia civil,NAO_DIGITAL
+Engenharia de dados,IT03
+Engenharia de prompts,GENAI
+Engenharia de software,IT07
+Engenharia elétrica,NAO_DIGITAL
+Engenharia mecânica,NAO_DIGITAL
+Engenharia química,NAO_DIGITAL
+Engrenagens,NAO_DIGITAL
+Enhesa,PRODB
+Enlaces de rádio,IT11
+Enscape,CAD3D
+Entity Framework,IT01
+Entra ID (Azure AD),IT06
+Envato,DSGNG
+Envios Extra,LOGOP
+Envios Logistics,LOGOP
+Enzimas,NAO_DIGITAL
+Eproc,PRODB
+Epóxi,NAO_DIGITAL
+Equipagem de postes,NAO_DIGITAL
+Equipamentos Bosch,NAO_DIGITAL
+Equipamentos Dell,IT11
+Equipamentos LG,NAO_DIGITAL
+Equipamentos Lenovo,IT11
+Equipamentos Midea,NAO_DIGITAL
+Equipamentos de corte,NAO_DIGITAL
+Equipamentos de cozinha,NAO_DIGITAL
+Equipamentos de elevação,NAO_DIGITAL
+Equipamentos de rede,IT11
+Equipamentos de áudio,NAO_DIGITAL
+Equipamentos elétricos,NAO_DIGITAL
+Ericsson,IT11
+Erwin,IT03
+Escadas,NAO_DIGITAL
+Escavadeira hidráulica,NAO_DIGITAL
+Escova (cabelo),NAO_DIGITAL
+Escovas,NAO_DIGITAL
+Esmaltação em gel,NAO_DIGITAL
+Esmalte,NAO_DIGITAL
+Esmeril,NAO_DIGITAL
+Esmerilhadeira,NAO_DIGITAL
+Espectrometria de massas,NAO_DIGITAL
+Espectrômetro,NAO_DIGITAL
+Espirometria,NAO_DIGITAL
+Espresso,DEPENDE
+Espátulas,NAO_DIGITAL
+Esquadrejadeira,NAO_DIGITAL
+Esquadro,NAO_DIGITAL
+Esquema hidráulico,NAO_DIGITAL
+Estatística,IT05
+Estação de retrabalho,NAO_DIGITAL
+Estação de solda,NAO_DIGITAL
+Estação total,NAO_DIGITAL
+Esteiras transportadoras,NAO_DIGITAL
+Esterilização,NAO_DIGITAL
+Estilete,NAO_DIGITAL
+Estruturas metálicas,NAO_DIGITAL
+Estufas,NAO_DIGITAL
+Estética,NAO_DIGITAL
+Ethernet,IT11
+Etus,MRKT
+Eventos de rastreamento,MRKT
+Everest,MRKT
+Evolution API,IT10
+Exact Sales,IT10
+Exaustores,NAO_DIGITAL
+Exaustão,NAO_DIGITAL
+Excel,PRODB
+Excel avançado,IT14
+Expo,IT02
+Express.js,IT02
+Extratora,NAO_DIGITAL
+Extração de DNA/RNA,NAO_DIGITAL
+Extrusora,NAO_DIGITAL
+FBD (blocos de funções),AUTIND
+FCA,NAO_DIGITAL
+FCI,FISC
+FCP,NAO_DIGITAL
+FCR,NAO_DIGITAL
+FEA,CAD3D
+FEFO,NAO_DIGITAL
+FEL,NAO_DIGITAL
+FGTS,NAO_DIGITAL
+FGTS Digital,FISC
+FICO Xpress,IT05
+FIDC,NAO_DIGITAL
+FIFO,NAO_DIGITAL
+FIO,PRODB
+FISPQ,NAO_DIGITAL
+FM-200,NAO_DIGITAL
+FMC,NAO_DIGITAL
+FMEA,NAO_DIGITAL
+FSC,NAO_DIGITAL
+FSSC 22000,NAO_DIGITAL
+FTIR,NAO_DIGITAL
+FTP,IT11
+FTTH,IT11
+FTTx,IT11
+FWA (acesso fixo sem fio),IT11
+Facas,NAO_DIGITAL
+Facebook,DEPENDE
+Facilities,NAO_DIGITAL
+FactoryTalk View,AUTIND
+Facão,NAO_DIGITAL
+Fagor,AUTIND
+Fan coil,NAO_DIGITAL
+Fancoil,NAO_DIGITAL
+Fanuc,AUTIND
+Farmácia,NAO_DIGITAL
+FastAPI,IT02
+Faturamento,NAO_DIGITAL
+Fechaduras,NAO_DIGITAL
+FedEx,NAO_DIGITAL
+Feedback,NAO_DIGITAL
+Feedz,IT10
+Feegow,IT10
+Fermentação,NAO_DIGITAL
+Ferragens,NAO_DIGITAL
+Ferramentaria,NAO_DIGITAL
+Ferramentas PPM,IT14
+Ferramentas da qualidade,NAO_DIGITAL
+Ferramentas de colaboração,PRODB
+Ferramentas de corte,NAO_DIGITAL
+Ferramentas de gestão de projetos,IT14
+Ferramentas de produtividade,PRODB
+Ferramentas digitais,PRODB
+Ferramentas elétricas,NAO_DIGITAL
+Ferramentas manuais,NAO_DIGITAL
+Ferramentas pneumáticas,NAO_DIGITAL
+Ferro de solda,NAO_DIGITAL
+FiberHome,IT11
+Fibra,DEPENDE
+Fibra óptica,IT11
+Ficha técnica,NAO_DIGITAL
+Fichas técnicas,NAO_DIGITAL
+Field service,IT11
+Figma,DSGN
+Filah,DEPENDE
+Filamento TPU,NAO_DIGITAL
+File server,IT06
+Filme stretch,NAO_DIGITAL
+Filmora,DSGNG
+Filtros,NAO_DIGITAL
+FinOps,IT06
+Final Cut,DSGNG
+Financiamento de veículos,NAO_DIGITAL
+Firebase,IT02
+Firebird,IT03
+Firewall,IT09
+Firmware,IT11
+Fisioterapia,NAO_DIGITAL
+Fit Dance,NAO_DIGITAL
+Fitas de borda,NAO_DIGITAL
+Flash (benefícios),IT10
+Flask,IT02
+FlexibleSearch,IT03
+Flexografia,NAO_DIGITAL
+Flexus,FISC
+Fluig,IT10
+Fluke,IT11
+Fluorescência de raios X,NAO_DIGITAL
+Flutter,IT02
+Flux,GENAI
+Fluxo de caixa,NAO_DIGITAL
+Fluxograma,NAO_DIGITAL
+Flyway,IT03
+Foice,NAO_DIGITAL
+Folha de pagamento,NAO_DIGITAL
+Fonoaudiologia,NAO_DIGITAL
+Fonte de bancada,NAO_DIGITAL
+Fonte de luz visível,IT11
+Fonte de luz óptica,IT11
+Fontes de alimentação,NAO_DIGITAL
+Fontes industriais,NAO_DIGITAL
+Forecast,NAO_DIGITAL
+Formatos de arquivo de imagem,DSGNG
+Formação de vigilante,NAO_DIGITAL
+Formão,NAO_DIGITAL
+Fornos,NAO_DIGITAL
+Forros,NAO_DIGITAL
+Fortes,FISC
+FortiGate,IT09
+Fortinet,IT09
+Fotona,NAO_DIGITAL
+Fraga,PRODB
+Freios,NAO_DIGITAL
+Fresa,NAO_DIGITAL
+Fresadora,NAO_DIGITAL
+Freshsales,IT10
+Fretebras,LOGOP
+Fretefy,LOGOP
+Fritadeira,NAO_DIGITAL
+Front-end,IT02
+Frota Legal,LOGOP
+Funil de vendas,NAO_DIGITAL
+Furadeira,NAO_DIGITAL
+Furadeira de bancada,NAO_DIGITAL
+Furadeira radial,NAO_DIGITAL
+Furukawa,IT11
+Fusion,LOGOP
+Fusion 360,CAD3D
+Fusão de fibra óptica,IT11
+Fusíveis,NAO_DIGITAL
+Futura,IT10
+Física,NAO_DIGITAL
+Fórmica,NAO_DIGITAL
+Fórmula Certa,IT10
+Fôrmas,NAO_DIGITAL
+G-Click,IT10
+GC (cromatografia),NAO_DIGITAL
+GC-MS,NAO_DIGITAL
+GCAP,FISC
+GCP-ICH,NAO_DIGITAL
+GD&T,NAO_DIGITAL
+GD4,PRODB
+GDS,PRODB
+GE4,IT10
+GED,PRODB
+GEO (otimização para IA generativa),MRKT
+GIA,FISC
+GIA-ST,FISC
+GINFOR,IT10
+GIS,CAD3D
+GISS,FISC
+GIV,LOGOP
+GKO,LOGOP
+GLP,NAO_DIGITAL
+GLPI,IT11
+GMT (sistema),DEPENDE
+GNRE,FISC
+GNSS,NAO_DIGITAL
+GOC,PRODB
+GPCT,NAO_DIGITAL
+GPO,IT11
+GPON,IT11
+GPRS,IT11
+GPS,NAO_DIGITAL
+GPVM,PRODB
+GRC,IT09
+GRI,NAO_DIGITAL
+GRO,NAO_DIGITAL
+GRRF,FISC
+GSST,NAO_DIGITAL
+GTPlan,LOGOP
+Gabarito,NAO_DIGITAL
+Gabaritos,NAO_DIGITAL
+Gainsight,IT10
+Galoneira,NAO_DIGITAL
+Gamma,GENAI
+Gastrostomia (GTT),NAO_DIGITAL
+Gateway,IT11
+Gatilhos mentais,NAO_DIGITAL
+Gaxetas,NAO_DIGITAL
+Gemini,GENAI
+Genesys,IT10
+Genetec,NAO_DIGITAL
+Genial,IT10
+Genially,DSGNG
+Genu,PRODB
+Georreferenciamento,CAD3D
+Geradores,NAO_DIGITAL
+Geradores de vapor,NAO_DIGITAL
+Gerber,CAD3D
+Gerid,PRODB
+Gesso,NAO_DIGITAL
+Gestta,IT10
+Gestão de equipes,NAO_DIGITAL
+Gestão de frotas,LOGOP
+Gestão de pessoas,NAO_DIGITAL
+Gestão de projetos,DEPENDE
+Gestão imobiliária,NAO_DIGITAL
+GestãoClick,IT10
+Gimbal,NAO_DIGITAL
+Giro Freezer,NAO_DIGITAL
+GisAgri,CAD3D
+Git,IT06
+GitHub Actions,IT06
+GitHub Copilot,GENAI
+GitLab,IT06
+Gitflow,IT06
+Global Sources,LOGOP
+Gmail,PRODB
+Go,IT01
+GoGo Board,IT01
+GoHighLevel,MRKT
+GoSoft,IT10
+Goivagem,NAO_DIGITAL
+Google Ads,MRKT
+Google Agenda,PRODB
+Google Analytics,MRKT
+Google Analytics 4,MRKT
+Google Apps Script,IT13
+Google Chat,PRODB
+Google Classroom,PRODB
+Google Cloud,IT06
+Google Docs,PRODB
+Google Drive,PRODB
+Google Earth,PRODB
+Google Forms,PRODB
+Google Home,NAO_DIGITAL
+Google Maps,PRODB
+Google Meet,PRODB
+Google Merchant Center,MRKT
+Google Meu Negócio,MRKT
+Google Play,IT02
+Google Search Console,MRKT
+Google Sheets,PRODB
+Google Slides,PRODB
+Google Tag Manager,MRKT
+Google Trends,MRKT
+Google Workspace,PRODB
+Google for Education,PRODB
+Gov.br,PRODB
+Governança de TI,IT12
+Grafana,IT06
+Grampeador,NAO_DIGITAL
+Grampeador pneumático,NAO_DIGITAL
+GraphQL,IT02
+Grasshopper,CAD3D
+Gravação a laser,NAO_DIGITAL
+Greemao,LOGOP
+Green Belt,NAO_DIGITAL
+GreenMile,LOGOP
+Grupo gerador,NAO_DIGITAL
+GstarCAD,CAD3D
+Guepardo,FISC
+Guilhotina,NAO_DIGITAL
+Guindaste,NAO_DIGITAL
+Gulp,IT02
+Gupy,IT10
+Gurobi,IT05
+Gás de mistura (solda),NAO_DIGITAL
+Gás refrigerante R404A,NAO_DIGITAL
+HACCP,NAO_DIGITAL
+HAZOP,NAO_DIGITAL
+HDI,IT11
+HDL,NAO_DIGITAL
+HDMI,IT11
+HID,NAO_DIGITAL
+HIS,IT10
+HK,IT10
+HODIE,LOGOP
+HPLC,NAO_DIGITAL
+HRMS/MS,NAO_DIGITAL
+HSE,DEPENDE
+HTML,IT02
+HTTP,IT07
+HUET,NAO_DIGITAL
+HVAC,NAO_DIGITAL
+Hackolade,IT03
+Haitian,NAO_DIGITAL
+Hardware,IT11
+Haver 8RC,NAO_DIGITAL
+Headset,NAO_DIGITAL
+Health score,NAO_DIGITAL
+Heidenhain,AUTIND
+Helm,IT06
+Help desk,IT11
+Hematologia,NAO_DIGITAL
+HeyGen,GENAI
+HiGHS,IT05
+Hibernate,IT01
+Hidrantes,NAO_DIGITAL
+Hidroterapia,NAO_DIGITAL
+Hidráulica,NAO_DIGITAL
+HikCentral,NAO_DIGITAL
+Hikvision,NAO_DIGITAL
+Hitachi,DEPENDE
+Hive,IT03
+Hogan,NAO_DIGITAL
+Holmes,IT14
+Honeywell,NAO_DIGITAL
+Hootsuite,MRKT
+Hot Alerts,NAO_DIGITAL
+Hotjar,DSGN
+Huawei,IT11
+Huawei Cloud,IT06
+HubSpot,IT10
+HugMe,IT10
+Hugging Face Transformers,GENAI
+Hyper-V,IT06
+I2C,NAO_DIGITAL
+IA,DEPENDE
+IA generativa,GENAI
+IAM,IT09
+IAPs,NAO_DIGITAL
+IATF 16949,NAO_DIGITAL
+IBAMA,NAO_DIGITAL
+IBGE,FISC
+IBI,NAO_DIGITAL
+IBM,DEPENDE
+IBM DOORS,IT07
+IBM Maximo,IT10
+IBS,NAO_DIGITAL
+IBroker,FISC
+ICH Q2(R2),NAO_DIGITAL
+ICMP,IT11
+ICMS,NAO_DIGITAL
+ICMS-ST,NAO_DIGITAL
+ICMS/IPI,NAO_DIGITAL
+IDS,IT09
+IDS/IPS,IT09
+IDWorks,LOGOP
+IEC,NAO_DIGITAL
+IEEE,NAO_DIGITAL
+IELTS,NAO_DIGITAL
+IFA,NAO_DIGITAL
+IFRS,NAO_DIGITAL
+IFS,IT10
+IGA,IT09
+IHM,AUTIND
+IHS,PRODB
+IIS,IT06
+IMAC,IT11
+IMDS,NAO_DIGITAL
+IMU (sensor inercial),NAO_DIGITAL
+INCA,AUTIND
+INMETRO,NAO_DIGITAL
+INSS,NAO_DIGITAL
+IOB,FISC
+IPI,NAO_DIGITAL
+IPS,IT09
+IPv4,IT11
+IPv6,IT11
+IQVIA,NAO_DIGITAL
+IR,DEPENDE
+IRATA,NAO_DIGITAL
+IRPF,NAO_DIGITAL
+IRPJ,NAO_DIGITAL
+IRPJ/CSLL,NAO_DIGITAL
+IRRF,NAO_DIGITAL
+IS (Imposto Seletivo),NAO_DIGITAL
+ISO,NAO_DIGITAL
+ISO 13485,NAO_DIGITAL
+ISO 14001,NAO_DIGITAL
+ISO 17025,NAO_DIGITAL
+ISO 27001,IT09
+ISO 27002,IT09
+ISO 27701,IT09
+ISO 31000,NAO_DIGITAL
+ISO 45001,NAO_DIGITAL
+ISO 50001,NAO_DIGITAL
+ISO 9000,NAO_DIGITAL
+ISO 9001,NAO_DIGITAL
+ISS,NAO_DIGITAL
+ISSDEC,FISC
+ISTQB,IT08
+ITAM,IT11
+ITGC,IT09
+ITIL,IT11
+ITR,NAO_DIGITAL
+ITS (sistemas inteligentes de transporte),NAO_DIGITAL
+ITSM,IT11
+IW,PRODB
+IXC,IT10
+Identificador de fibra ativa,IT11
+Illustrator,DSGNG
+Iluminação,NAO_DIGITAL
+Iluminação LED,NAO_DIGITAL
+Imoview,IT10
+ImportSys,IT10
+Imposto Seletivo,NAO_DIGITAL
+Impressora Zebra,IT11
+Impressora de etiquetas,IT11
+Impressoras,IT11
+Impressoras Bematech,IT11
+Impressoras Epson,IT11
+Impressoras HP,IT11
+Impressoras Kyocera,IT11
+Impressoras Xerox,IT11
+Impressoras Zebra,IT11
+Impressoras fiscais,IT11
+Impressoras térmicas,IT11
+Impressão 3D,CAD3D
+Impressão DTF,NAO_DIGITAL
+Impressão UV,NAO_DIGITAL
+Impressão digital,NAO_DIGITAL
+Impressão offset,NAO_DIGITAL
+Imunologia,NAO_DIGITAL
+InShot,DSGNG
+Inbound marketing,MRKT
+Inbound/Outbound logístico,NAO_DIGITAL
+Incoterms,NAO_DIGITAL
+Indeed,IT10
+Index (ERP),IT10
+Indicadores de RH,NAO_DIGITAL
+Indicadores financeiros,NAO_DIGITAL
+InfoJobs,IT10
+Infoboard,PRODB
+Informakon,IT10
+Informática básica,PRODB
+InfraWorks,CAD3D
+Infraestrutura,DEPENDE
+Infraestrutura como código,IT06
+Infraestrutura de TI,IT06
+Infraspeak,IT10
+Inglês,NAO_DIGITAL
+Inglês técnico,NAO_DIGITAL
+Injetora,NAO_DIGITAL
+Injeção eletrônica,NAO_DIGITAL
+Inside sales,NAO_DIGITAL
+Insomnia,IT08
+Inspeção de qualidade,NAO_DIGITAL
+Inspeção visual,NAO_DIGITAL
+Instagram,MRKT
+Instalação de equipamentos,NAO_DIGITAL
+Instalação de rastreadores,NAO_DIGITAL
+Instalações elétricas,NAO_DIGITAL
+Instalações sanitárias,NAO_DIGITAL
+Instrumentação,NAO_DIGITAL
+Instrumentos de medição,NAO_DIGITAL
+Integra,LOGOP
+Integração entre sistemas,IT07
+Integração sensorial,NAO_DIGITAL
+Intelbras,NAO_DIGITAL
+Inteligência artificial,GENAI
+Intelipost,LOGOP
+Interfaces seriais,NAO_DIGITAL
+Interfone,NAO_DIGITAL
+Interfonia,NAO_DIGITAL
+Interloque,NAO_DIGITAL
+Internet,PRODB
+Internet banking,PRODB
+Interruptores,NAO_DIGITAL
+Intranet,PRODB
+Inventário,NAO_DIGITAL
+Inversor de frequência,NAO_DIGITAL
+Inversores de frequência,NAO_DIGITAL
+Invoice,NAO_DIGITAL
+Involves,LOGOP
+Involves Stage,LOGOP
+IoT,IT11
+Ishikawa,NAO_DIGITAL
+Isolamento térmico,NAO_DIGITAL
+Istio,IT06
+Iveco,NAO_DIGITAL
+JBoss,IT06
+JCL,IT01
+JD Edwards,IT10
+JFL,NAO_DIGITAL
+JMS,IT07
+JMeter,IT08
+JPA,IT01
+JSF,IT02
+JSON,IT07
+JSP,IT02
+JUnit,IT08
+JWT,IT09
+Jardinagem,NAO_DIGITAL
+Jateamento abrasivo,NAO_DIGITAL
+Jato de água,NAO_DIGITAL
+Java,IT01
+JavaFX,IT01
+JavaScript,IT02
+Jaé,PRODB
+Jenkins,IT06
+Jest,IT08
+Jettax,FISC
+Jira,IT12
+John Deere,NAO_DIGITAL
+Joomla,IT02
+Junta Comercial,NAO_DIGITAL
+JusBrasil,PRODB
+K-SRM,IT10
+KCS,IT11
+KMM,LOGOP
+KNIME,IT04
+KPIs,NAO_DIGITAL
+KUKA,AUTIND
+Kafka,IT07
+Kahoot,PRODB
+Kairos,IT10
+Kaizen,NAO_DIGITAL
+Kamino,IT10
+Kamishibai,NAO_DIGITAL
+Kanban,DEPENDE
+Kardex,LOGOP
+Keba,NAO_DIGITAL
+Keeta,LOGOP
+Kenlo,IT10
+Kenoby,IT10
+Keras,IT05
+Keyence,NAO_DIGITAL
+Keystone,IT11
+Keystone (conector de rede),IT11
+Kibana,IT06
+Kit limpa vidros,NAO_DIGITAL
+Kling,GENAI
+Knapp,LOGOP
+Komatsu,NAO_DIGITAL
+Kommo,IT10
+Konica Minolta,IT11
+Kotlin,IT01
+Kubernetes,IT06
+Kustomize,IT06
+Kwai,LOGOP
+L2/L3,IT11
+L3VPN,IT11
+LALUR,FISC
+LAN/WAN,IT11
+LC-MS,NAO_DIGITAL
+LC-MS/MS,NAO_DIGITAL
+LC-QTOF,NAO_DIGITAL
+LCDPR,FISC
+LDAP,IT11
+LEED,NAO_DIGITAL
+LESS,IT02
+LGPD,IT09
+LIDAR,NAO_DIGITAL
+LIMS,IT10
+LIN (protocolo),AUTIND
+LIS,IT10
+LLMs,GENAI
+LMS,IT10
+LOPA,NAO_DIGITAL
+LOTO,NAO_DIGITAL
+LPCO,NAO_DIGITAL
+LPIC,IT06
+LPR,NAO_DIGITAL
+LRS Pager,LOGOP
+LS Electric,AUTIND
+LTCAT,NAO_DIGITAL
+LTV,NAO_DIGITAL
+Laboratório injetor,NAO_DIGITAL
+Ladder,AUTIND
+Lalamove,LOGOP
+Laminadora,NAO_DIGITAL
+Laminadora de roscas,NAO_DIGITAL
+Laminadoras,NAO_DIGITAL
+Landing pages,MRKT
+LangChain,GENAI
+LangGraph,GENAI
+Lantek,AUTIND
+Lançamento de cabos,IT11
+Lançamento de cabos de telecom,IT11
+Laqueação,NAO_DIGITAL
+Laravel,IT02
+Laser,NAO_DIGITAL
+Laser scanner,NAO_DIGITAL
+Laser tracker,NAO_DIGITAL
+Latromi,LOGOP
+Lavadora,NAO_DIGITAL
+Lavadora de alta pressão,NAO_DIGITAL
+Lavadora de piso,NAO_DIGITAL
+Lavieen,NAO_DIGITAL
+LayOut,CAD3D
+Lead time,NAO_DIGITAL
+Lean,NAO_DIGITAL
+Lean Six Sigma,NAO_DIGITAL
+Lean construction,NAO_DIGITAL
+Lean manufacturing,NAO_DIGITAL
+LeanPath,PRODB
+Lecom,IT14
+Lectra,CAD3D
+Legal Manager,IT10
+Legal One,IT10
+Legion,CAD3D
+Legislação trabalhista,NAO_DIGITAL
+Legislação tributária,NAO_DIGITAL
+Lei de Licitações,NAO_DIGITAL
+Leitor 3D,IT11
+Leitor de código de barras,LOGOP
+Leitores biométricos,NAO_DIGITAL
+Leitos para cabos,NAO_DIGITAL
+Leitura de desenho técnico,NAO_DIGITAL
+Leitura de diagramas elétricos,NAO_DIGITAL
+Leitura de mapas,NAO_DIGITAL
+Lenel,NAO_DIGITAL
+Lensômetro,NAO_DIGITAL
+Leroy Merlin,LOGOP
+Liberação miofascial,NAO_DIGITAL
+Libras,NAO_DIGITAL
+LibreOffice,PRODB
+Licença de Importação,NAO_DIGITAL
+Licitações públicas,NAO_DIGITAL
+Licitações-e,PRODB
+Light steel framing,NAO_DIGITAL
+LightGBM,IT05
+Lightning Web Components,IT02
+Lightroom,DSGNG
+Lima,NAO_DIGITAL
+Limpeza de pele,NAO_DIGITAL
+Lincros,LOGOP
+Linha Suprema (esquadrias),NAO_DIGITAL
+Linha de transmissão alta tensão,NAO_DIGITAL
+Linha viva,NAO_DIGITAL
+Link Flow,IT10
+LinkedIn,DEPENDE
+LinkedIn Ads,MRKT
+LinkedIn Recruiter,IT10
+LinkedIn Sales Navigator,IT10
+Linux,IT06
+Linx,IT10
+Liquibase,IT03
+Liquidificador,NAO_DIGITAL
+Livros fiscais,FISC
+Lixadeira,NAO_DIGITAL
+Lixamento,NAO_DIGITAL
+LlamaIndex,GENAI
+LoRa,IT11
+Localizador de cabos,IT11
+Logcomex,FISC
+Loggi,LOGOP
+Logistics,LOGOP
+Logs,IT06
+LonWorks,AUTIND
+Lonas,NAO_DIGITAL
+Looker,IT04
+Looker Studio,IT04
+Lotus Notes,PRODB
+Lovable,GENAI
+Low-code,IT13
+Lubrificação,NAO_DIGITAL
+Lucidchart,IT14
+Lucro Presumido,NAO_DIGITAL
+Lucro Real,NAO_DIGITAL
+Lumion,CAD3D
+Lupa,NAO_DIGITAL
+Lusha,IT10
+Luxímetro,NAO_DIGITAL
+Lycra,NAO_DIGITAL
+Lâminas de madeira,NAO_DIGITAL
+Lâminas ultracompactas,NAO_DIGITAL
+Líquido penetrante,NAO_DIGITAL
+Lógica de programação,IT01
+MANTRA,FISC
+MAPA (Ministério da Agricultura),NAO_DIGITAL
+MASP,NAO_DIGITAL
+MASP/8D,NAO_DIGITAL
+MATLAB,IT01
+MATLAB/Simulink,IT01
+MBR,NAO_DIGITAL
+MCITP,IT11
+MCMV,NAO_DIGITAL
+MCP,GENAI
+MCPSE,NAO_DIGITAL
+MCSA,IT11
+MCSE,IT11
+MDF,NAO_DIGITAL
+MDF-e,FISC
+MDM,DEPENDE
+MDP,NAO_DIGITAL
+MEC,NAO_DIGITAL
+MEI,NAO_DIGITAL
+MER/BER (sinal),IT11
+MES,IT10
+MFA,IT09
+MIT (DCTFWeb),FISC
+MITRE ATT&CK,IT09
+MLOps,IT05
+MLflow,IT05
+MOPP,NAO_DIGITAL
+MP4,DSGNG
+MPLS,IT11
+MPS (outsourcing de impressão),IT11
+MQTT,IT07
+MRP,NAO_DIGITAL
+MS Project,IT14
+MS-DOS,IT11
+MSA,NAO_DIGITAL
+MTBF,NAO_DIGITAL
+MTCSE,IT09
+MTE,NAO_DIGITAL
+MTM,NAO_DIGITAL
+MTR,NAO_DIGITAL
+MTRIX,LOGOP
+MTTR,NAO_DIGITAL
+MV,IT10
+MVC,IT07
+MVVM,IT07
+MXM,IT10
+Macaco hidráulico,NAO_DIGITAL
+Machine learning,IT05
+Macros,IT13
+Made-in-China,LOGOP
+Madeira maciça,NAO_DIGITAL
+Magalu,LOGOP
+Magento,LOGOP
+Magis5,LOGOP
+Mailchimp,MRKT
+Make,IT13
+Malha,NAO_DIGITAL
+Mancais,NAO_DIGITAL
+Mandrilhamento,NAO_DIGITAL
+Mangueiras,NAO_DIGITAL
+Manifold,NAO_DIGITAL
+Manuais de serviço,NAO_DIGITAL
+Manus,GENAI
+Manuseio de dinheiro,NAO_DIGITAL
+Manutenção básica de veículos,NAO_DIGITAL
+Manutenção corretiva,NAO_DIGITAL
+Manutenção de celulares,IT11
+Manutenção de computadores,IT11
+Manutenção de elevadores,NAO_DIGITAL
+Manutenção de equipamentos,DEPENDE
+Manutenção de impressoras,IT11
+Manutenção de notebooks,IT11
+Manutenção elétrica,NAO_DIGITAL
+Manutenção industrial,NAO_DIGITAL
+Manutenção mecânica,NAO_DIGITAL
+Manutenção predial,NAO_DIGITAL
+Manutenção preditiva,NAO_DIGITAL
+Manutenção preventiva,NAO_DIGITAL
+ManyChat,MRKT
+Manômetro,NAO_DIGITAL
+Mapas de calor,DSGN
+Maps,DEPENDE
+Marcenaria,NAO_DIGITAL
+MariaDB,IT03
+Marketing,NAO_DIGITAL
+Marketing digital,MRKT
+Marketplace,LOGOP
+Martelete,NAO_DIGITAL
+Martelo,NAO_DIGITAL
+Massa (pintura),NAO_DIGITAL
+Massa corrida,NAO_DIGITAL
+Massagem desportiva,NAO_DIGITAL
+Massagem modeladora,NAO_DIGITAL
+Massagem relaxante,NAO_DIGITAL
+Masseira,NAO_DIGITAL
+Massoterapia,NAO_DIGITAL
+Mastermaq,FISC
+Mastersaf,FISC
+Matemática computacional,IT05
+Matera,IT10
+Matplotlib,IT05
+Maven,IT01
+Mazatrol,AUTIND
+Maçarico,NAO_DIGITAL
+Mecatrônica,NAO_DIGITAL
+Mecânica,NAO_DIGITAL
+Mecânica automotiva,NAO_DIGITAL
+Medicina veterinária,NAO_DIGITAL
+Medidores de sinal,IT11
+Medições,NAO_DIGITAL
+Mega ERP,IT10
+Megômetro,NAO_DIGITAL
+Meios de pagamento,NAO_DIGITAL
+Melhor Envio,LOGOP
+Melhoria contínua,NAO_DIGITAL
+Memória RAM,IT11
+Mensageria,IT07
+Mentimeter,PRODB
+Mercado Ads,MRKT
+Mercado Eletrônico,IT10
+Mercado Envios,LOGOP
+Mercado Livre,LOGOP
+Mercado Pago,NAO_DIGITAL
+Mercadão,LOGOP
+Mercantis,IT10
+Mercedes-Benz,NAO_DIGITAL
+Merchandising,NAO_DIGITAL
+Mercos,IT10
+Messenger (Domínio),FISC
+Mestrado,NAO_DIGITAL
+Meta Ads,MRKT
+Meta Business,MRKT
+Meta Business Suite,MRKT
+Meta Conversions API,MRKT
+Meta Pixel,MRKT
+Metabase,IT04
+Metadados,IT10
+Metodologia Hay,NAO_DIGITAL
+Metodologia SENAI,NAO_DIGITAL
+Metodologias ativas de ensino,NAO_DIGITAL
+Metodologias ágeis,IT12
+Metrologia,NAO_DIGITAL
+Meu INSS,PRODB
+Mezmo,IT06
+Micro retífica,NAO_DIGITAL
+MicroStation,CAD3D
+Microagulhamento,NAO_DIGITAL
+Microbiologia,NAO_DIGITAL
+Microcontroladores,IT01
+Microfone,NAO_DIGITAL
+Micrologix,AUTIND
+Micropercussão,NAO_DIGITAL
+Micropuncionadora,NAO_DIGITAL
+Microscopia,NAO_DIGITAL
+Microscópio,NAO_DIGITAL
+Microsoft,IT11
+Microsoft 365,PRODB
+Microsoft Azure,IT06
+Microsoft Clarity,MRKT
+Microsoft Defender,IT09
+Microsoft Dynamics,IT10
+Microsoft Exchange,IT11
+Microsoft Fabric,IT03
+Microsoft Forms,PRODB
+Microsoft Intune,IT11
+Microsoft Lists,IT12
+Microsoft Planner,IT12
+Microsoft Teams,PRODB
+Microsserviços,IT07
+Micrômetro,NAO_DIGITAL
+Middleware,IT07
+Midjourney,GENAI
+MikroTik,IT11
+Millennium,IT10
+Mimaki,NAO_DIGITAL
+Mindset Unous,IT10
+Minitab,IT05
+Miro,IT14
+Misturador industrial,NAO_DIGITAL
+Mitsubishi (comandos),AUTIND
+Mixpanel,IT04
+Mobile,DEPENDE
+Mobuss,IT10
+Mockito,IT08
+Modbus,AUTIND
+Modelagem (manual),NAO_DIGITAL
+Modelagem 3D,CAD3D
+Modelagem de chapas (Sheet Metal),CAD3D
+Modelagem de dados,IT03
+Modelo Denver,NAO_DIGITAL
+Modelo OSI,IT11
+Modem,IT11
+Moedor,NAO_DIGITAL
+Moinhos,NAO_DIGITAL
+Moldadora,NAO_DIGITAL
+Moldes e matrizes,NAO_DIGITAL
+Monday.com,IT12
+MongoDB,IT03
+Monitoramento,DEPENDE
+Monitoramento de aplicações,IT06
+Monitoramento de redes,IT06
+Monitoramento de servidores,IT06
+Monitoramento eletrônico,NAO_DIGITAL
+Monitores,IT11
+Montagem,NAO_DIGITAL
+Montagem de computadores,IT11
+Montagem de pratos,NAO_DIGITAL
+Montagem mecânica,NAO_DIGITAL
+Moodle,IT10
+Mop,NAO_DIGITAL
+Moskit,IT10
+Motion Design,DSGNG
+Moto própria,NAO_DIGITAL
+MotoTalk,LOGOP
+Motobombas,NAO_DIGITAL
+Motoniveladora,NAO_DIGITAL
+Motopoda,NAO_DIGITAL
+Motor de partida,NAO_DIGITAL
+Motores Caterpillar,NAO_DIGITAL
+Motores Cummins,NAO_DIGITAL
+Motores diesel,NAO_DIGITAL
+Motores elétricos,NAO_DIGITAL
+Motosserra,NAO_DIGITAL
+Movidesk,IT10
+Multicálculo,IT10
+Multímetro,NAO_DIGITAL
+Munck,NAO_DIGITAL
+MySQL,IT03
+Máquina SOS,NAO_DIGITAL
+Máquina colarete,NAO_DIGITAL
+Máquina de Vendas,NAO_DIGITAL
+Máquina de balanceamento,NAO_DIGITAL
+Máquina de braço,NAO_DIGITAL
+Máquina de café expresso,NAO_DIGITAL
+Máquina de costura,NAO_DIGITAL
+Máquina de costura reta,NAO_DIGITAL
+Máquina de fusão óptica,NAO_DIGITAL
+Máquina de limpeza,NAO_DIGITAL
+Máquina de solda,NAO_DIGITAL
+Máquina envasadora,NAO_DIGITAL
+Máquina interlock,NAO_DIGITAL
+Máquina overloque,NAO_DIGITAL
+Máquina pespontadeira,NAO_DIGITAL
+Máquina ponto cadeia,NAO_DIGITAL
+Máquina ponto corrente,NAO_DIGITAL
+Máquina reta,NAO_DIGITAL
+Máquina travete,NAO_DIGITAL
+Máquinas Mazak,NAO_DIGITAL
+Máquinas de corte,NAO_DIGITAL
+Máquinas de corte e dobra,NAO_DIGITAL
+Máquinas elétricas,NAO_DIGITAL
+Máquinas industriais,NAO_DIGITAL
+Máquinas injetoras,NAO_DIGITAL
+Máquinas pesadas,NAO_DIGITAL
+Máquinas-ferramentas,NAO_DIGITAL
+Média tensão,NAO_DIGITAL
+Módulos de potência,NAO_DIGITAL
+NAC,IT09
+NAT,IT11
+NBC TG,NAO_DIGITAL
+NBR,NAO_DIGITAL
+NBR 17240,NAO_DIGITAL
+NBR 5410,NAO_DIGITAL
+NBR 5419,NAO_DIGITAL
+NBS,IT10
+NCE,DEPENDE
+NCM,NAO_DIGITAL
+NDR,IT09
+NEBOSH,NAO_DIGITAL
+NF-e,FISC
+NFC-e,FISC
+NFPA,NAO_DIGITAL
+NFS-e,FISC
+NG (Keevo),FISC
+NIST,IT09
+NLB,IT06
+NLP,IT05
+NLTK,IT05
+NOC,IT11
+NPI,NAO_DIGITAL
+NPS,NAO_DIGITAL
+NR-01,NAO_DIGITAL
+NR-10,NAO_DIGITAL
+NR-10 SEP,NAO_DIGITAL
+NR-11,NAO_DIGITAL
+NR-12,NAO_DIGITAL
+NR-13,NAO_DIGITAL
+NR-15,NAO_DIGITAL
+NR-17,NAO_DIGITAL
+NR-18,NAO_DIGITAL
+NR-20,NAO_DIGITAL
+NR-22,NAO_DIGITAL
+NR-23,NAO_DIGITAL
+NR-32,NAO_DIGITAL
+NR-33,NAO_DIGITAL
+NR-34,NAO_DIGITAL
+NR-35,NAO_DIGITAL
+NR-5,NAO_DIGITAL
+NR-6,NAO_DIGITAL
+NR-7,NAO_DIGITAL
+NRs,NAO_DIGITAL
+NTFS,IT06
+NUnit,IT08
+NVR,NAO_DIGITAL
+Nagios,IT06
+Nano Banana,GENAI
+Nasajon,IT10
+Naturologia,NAO_DIGITAL
+Navisworks,CAD3D
+Nectar CRM,IT10
+Neogrid,LOGOP
+Neovero,IT10
+NestJS,IT02
+NetSuite,IT10
+Netfactor,IT10
+Netshoes,LOGOP
+Netskope,IT09
+Next (manutenção),IT10
+Next.js,IT02
+Nexti,IT10
+Nginx,IT06
+Nibo,IT10
+Nice,DEPENDE
+Nielsen,IT04
+Nimbi,IT10
+No-code,IT13
+NoSQL,IT03
+Nobreak,NAO_DIGITAL
+Node.js,IT02
+Nokia,IT11
+Nomus,IT10
+Normas de segurança,NAO_DIGITAL
+Normas técnicas,NAO_DIGITAL
+Nota Fiscal Paulista,FISC
+Nota fiscal,NAO_DIGITAL
+Notas fiscais,NAO_DIGITAL
+NotebookLM,GENAI
+Notion,IT14
+Novec,NAO_DIGITAL
+NumPy,IT05
+Nutrição,NAO_DIGITAL
+Nutrição enteral,NAO_DIGITAL
+Nuvem de pontos,CAD3D
+Nuvemshop,LOGOP
+Não é habilidade,NAO_DIGITAL
+Nível a laser,NAO_DIGITAL
+OAB,NAO_DIGITAL
+OAuth,IT09
+OAuth2,IT07
+OBS Studio,DSGNG
+OCR,DEPENDE
+OEE,NAO_DIGITAL
+OFX,NAO_DIGITAL
+OHSAS 18001,NAO_DIGITAL
+OIDC,IT09
+OKR,NAO_DIGITAL
+OKRs,NAO_DIGITAL
+OLT,IT11
+OLX,LOGOP
+OMNI/OMS,LOGOP
+ONA,NAO_DIGITAL
+ONR,PRODB
+ONU/ONT,IT11
+ONVIF,NAO_DIGITAL
+OPC,AUTIND
+OPEX,NAO_DIGITAL
+OPLOG,NAO_DIGITAL
+OR-Tools,IT05
+ORSE,NAO_DIGITAL
+OSGT,IT10
+OSPF,IT11
+OTAs (agências de viagem online),LOGOP
+OTDR,IT11
+OTIF,NAO_DIGITAL
+OTRS,IT11
+OWASP Top 10,IT09
+Obrasoft,PRODB
+Obrigações acessórias,FISC
+Odoo,IT10
+OiTchau,PRODB
+Olist,LOGOP
+Omie,IT10
+Omnibees,PRODB
+Omnichannel,DEPENDE
+Omnichat,IT10
+Omnilink,LOGOP
+Omron,AUTIND
+OnBase,IT14
+Onboarding,NAO_DIGITAL
+OneDrive,PRODB
+OneNote,PRODB
+Onixsat,LOGOP
+Onvio,FISC
+Opa Suite,IT10
+Open Finance,NAO_DIGITAL
+Open SIL,LOGOP
+OpenAI,GENAI
+OpenFOAM,CAD3D
+OpenShift,IT06
+OpenTelemetry,IT06
+Opentech,LOGOP
+OperaKof,LOGOP
+Operação de empilhadeira,NAO_DIGITAL
+Operação de munck,NAO_DIGITAL
+Opus Clip,DSGNG
+Oracle,DEPENDE
+Oracle Cloud (OCI),IT06
+Oracle Data Integrator,IT03
+Oracle ERP,IT10
+Oracle Hyperion,IT10
+Oracle Opera,IT10
+Oracle SWB,IT10
+Ordens de serviço,NAO_DIGITAL
+OrçaFascio,IT14
+Osciloscópio,NAO_DIGITAL
+Osmose reversa,NAO_DIGITAL
+Ottimizza,FISC
+Ouro Verde,DEPENDE
+OutBuyCenter,IT10
+Outbound,NAO_DIGITAL
+Outlook,PRODB
+Ouvidoria,NAO_DIGITAL
+Overloque,NAO_DIGITAL
+Oxiacetileno,NAO_DIGITAL
+Oxicorte,NAO_DIGITAL
+Oxigás,NAO_DIGITAL
+P&ID,NAO_DIGITAL
+PABX,IT11
+PACS,PRODB
+PALC,NAO_DIGITAL
+PAM,IT09
+PBQP-H,NAO_DIGITAL
+PC,DEPENDE
+PC-DMIS,AUTIND
+PCA,DEPENDE
+PCB,CAD3D
+PCC (retenções),NAO_DIGITAL
+PCI DSS,IT09
+PCM,NAO_DIGITAL
+PCMSO,NAO_DIGITAL
+PCP,NAO_DIGITAL
+PCP Master,IT10
+PCR,NAO_DIGITAL
+PDCA,NAO_DIGITAL
+PDF,PRODB
+PDI,NAO_DIGITAL
+PDM,CAD3D
+PDV,LOGOP
+PEAD,NAO_DIGITAL
+PECS,NAO_DIGITAL
+PEPS,NAO_DIGITAL
+PER/DCOMP,FISC
+PET (material),NAO_DIGITAL
+PGDAS,FISC
+PGFN,FISC
+PGR,NAO_DIGITAL
+PHP,IT01
+PI System,IT03
+PIS,NAO_DIGITAL
+PIS/COFINS,NAO_DIGITAL
+PIX,NAO_DIGITAL
+PJe,PRODB
+PJe-Calc,PRODB
+PL/SQL,IT01
+PLM,CAD3D
+PM,DEPENDE
+PMB (auditoria farmacêutica),NAO_DIGITAL
+PMBOK,IT12
+PMI,NAO_DIGITAL
+PMI-ACP,IT12
+PMO,NAO_DIGITAL
+PMO-CP,NAO_DIGITAL
+PMOC,NAO_DIGITAL
+PMP,NAO_DIGITAL
+PMS (hotelaria),IT10
+PMV,NAO_DIGITAL
+PNCP,PRODB
+POP,NAO_DIGITAL
+POS/TEF,LOGOP
+PPAP,NAO_DIGITAL
+PPCI,NAO_DIGITAL
+PPP,NAO_DIGITAL
+PPR,NAO_DIGITAL
+PPRA,NAO_DIGITAL
+PRINCE2,IT12
+PROC (protocolo fonoaudiológico),NAO_DIGITAL
+PROMPT (fonoaudiologia),NAO_DIGITAL
+PRTG,IT06
+PS,DEPENDE
+PTH,NAO_DIGITAL
+PTP (rede ponto a ponto),IT11
+PVC,NAO_DIGITAL
+PVPS,NAO_DIGITAL
+Packing list,NAO_DIGITAL
+Pacote Adobe,DSGNG
+Pacote Office,PRODB
+Pacto,IT10
+Padronização de processos,NAO_DIGITAL
+Painéis de LED,NAO_DIGITAL
+Painéis elétricos,NAO_DIGITAL
+Paleteira,NAO_DIGITAL
+Paleteira elétrica,NAO_DIGITAL
+Paletização,NAO_DIGITAL
+Palo Alto Networks,IT09
+Pandapé,IT10
+Pandas,IT05
+Pantone,NAO_DIGITAL
+Paquímetro,NAO_DIGITAL
+Parafusadeira,NAO_DIGITAL
+Pareto,NAO_DIGITAL
+Partículas magnéticas,NAO_DIGITAL
+Passivos,DEPENDE
+Patch panel,IT11
+Patologia clínica,NAO_DIGITAL
+Payback,NAO_DIGITAL
+Peccinin,NAO_DIGITAL
+Pedagogia,NAO_DIGITAL
+Peelings,NAO_DIGITAL
+Pendrive,IT11
+Pentaho,IT03
+People Analytics,IT04
+Perfilados,NAO_DIGITAL
+Pergamum,PRODB
+Periféricos,IT11
+Permissão de trabalho,NAO_DIGITAL
+Pesquisa de satisfação,NAO_DIGITAL
+Pesquisas de campo,NAO_DIGITAL
+Petronect,PRODB
+Peças processuais,NAO_DIGITAL
+Photoshop,DSGNG
+Picking,NAO_DIGITAL
+Pier,IT10
+Pilates,NAO_DIGITAL
+Piloto automático agrícola,NAO_DIGITAL
+Pilz,AUTIND
+Pincel,NAO_DIGITAL
+Pinecone,GENAI
+Ping,IT11
+Pingadeira,NAO_DIGITAL
+Pinterest,MRKT
+Pinterest Ads,MRKT
+Pintura,NAO_DIGITAL
+Pintura airless,NAO_DIGITAL
+Pintura epóxi,NAO_DIGITAL
+PipeRun,IT10
+Pipedrive,IT10
+Pipefy,IT12
+Pirômetro,NAO_DIGITAL
+Pistola de pintura,NAO_DIGITAL
+Pixel (Meta),MRKT
+Plaina,NAO_DIGITAL
+Planilhas eletrônicas,PRODB
+Plano de controle,NAO_DIGITAL
+Planograma,NAO_DIGITAL
+Plastificadora,NAO_DIGITAL
+Plataforma elevatória,NAO_DIGITAL
+Plataforma omnichannel,PRODB
+Plataformas B2B/B2C,LOGOP
+Plataformas de recrutamento,IT10
+Plataformas digitais,DEPENDE
+Playwright,IT08
+Ploomes,IT10
+Plotter,NAO_DIGITAL
+Plotter de recorte,NAO_DIGITAL
+Pneumática,NAO_DIGITAL
+PoE,IT11
+Podador,NAO_DIGITAL
+Poka-yoke,NAO_DIGITAL
+Policarbonato,NAO_DIGITAL
+Policorte,NAO_DIGITAL
+Polimento,NAO_DIGITAL
+Politriz,NAO_DIGITAL
+Poliuretano,NAO_DIGITAL
+Ponte rolante,NAO_DIGITAL
+Ponto eletrônico,IT10
+PontoMais,IT10
+Pontotel,PRODB
+Portais da SEFAZ,FISC
+Portal de Compras Públicas,PRODB
+Portal Único Siscomex,FISC
+Portaria 344/98,NAO_DIGITAL
+Portaria eletrônica,IT11
+Portaria informatizada,PRODB
+Portaria remota,IT11
+Portões eletrônicos,NAO_DIGITAL
+Positron,LOGOP
+PostgreSQL,IT03
+Postman,IT08
+Power Apps,IT13
+Power Automate,IT13
+Power BI,IT04
+Power Pivot,IT04
+Power Platform,IT13
+Power Query,IT04
+Power meter óptico,IT11
+PowerDesigner,IT03
+PowerMill,AUTIND
+PowerPoint,PRODB
+PowerShape,CAD3D
+PowerShell,IT13
+Precificação,NAO_DIGITAL
+Predictive Index,NAO_DIGITAL
+Predize,IT10
+Preenchedores,NAO_DIGITAL
+Prefect,IT03
+Preference,CAD3D
+Pregão eletrônico,PRODB
+Premiere,DSGNG
+Prensa,NAO_DIGITAL
+Prensa excêntrica,NAO_DIGITAL
+Prensa hidráulica,NAO_DIGITAL
+Preparo de massas,NAO_DIGITAL
+Prescrição nutricional,NAO_DIGITAL
+Prestserv,PRODB
+Prevision,IT14
+Primavera P6,IT14
+Primeiros socorros,NAO_DIGITAL
+Primer,NAO_DIGITAL
+Primers,NAO_DIGITAL
+Print server,IT06
+Procec,FISC
+Procedimentos injetáveis,NAO_DIGITAL
+Processo civil,NAO_DIGITAL
+Procfit,IT10
+Procon,NAO_DIGITAL
+Produtividade,NAO_DIGITAL
+Produtos de telecom,NAO_DIGITAL
+Produtos químicos,NAO_DIGITAL
+Profibus,AUTIND
+Profinet,AUTIND
+Programação,IT01
+Projedata,IT10
+Projetor,DEPENDE
+Projetor de perfil,NAO_DIGITAL
+Projudi,PRODB
+Projuris,IT10
+Promad,IT10
+Prometheus,IT06
+Promob,CAD3D
+Promoter (sistema de trade),LOGOP
+Prontuário eletrônico,PRODB
+Prosoft,FISC
+Prototipagem,NAO_DIGITAL
+Proxmox,IT06
+Proxy,IT09
+Prumo,NAO_DIGITAL
+Psicologia,NAO_DIGITAL
+PuLP,IT05
+Pub/Sub,IT07
+Punção,NAO_DIGITAL
+Punção venosa,NAO_DIGITAL
+PyTorch,IT05
+Pyomo,IT05
+Python,IT01
+Pá carregadeira,NAO_DIGITAL
+QA de software,IT08
+QGIS,CAD3D
+QR Code,LOGOP
+QRadar,IT09
+QTA,NAO_DIGITAL
+Qdrant,GENAI
+QiBuilder,CAD3D
+Qlik,IT04
+QoS,IT11
+Qsense,IT03
+Quadros de distribuição,NAO_DIGITAL
+Quadros elétricos,NAO_DIGITAL
+Qualitor,IT11
+Questor,FISC
+Quiver,IT10
+R,IT05
+RACI,NAO_DIGITAL
+RAG,GENAI
+RAID,IT06
+RAIS,FISC
+RAN,IT11
+RBAC,IT09
+RCA,NAO_DIGITAL
+RCM,NAO_DIGITAL
+RCS,MRKT
+RD,DEPENDE
+RD Station,MRKT
+RD Station CRM,IT10
+RDC 665/2022,NAO_DIGITAL
+RDO,NAO_DIGITAL
+RDS,IT06
+REGIN,FISC
+REXX,IT01
+RFI,NAO_DIGITAL
+RFID,DEPENDE
+RFP,NAO_DIGITAL
+RFQ,NAO_DIGITAL
+RGM,NAO_DIGITAL
+RH,NAO_DIGITAL
+RHiD,IT10
+RICMS,NAO_DIGITAL
+RJ45,IT11
+RL Sistemas,LOGOP
+RLHF,GENAI
+RLI,NAO_DIGITAL
+RMM,IT11
+RMS,IT10
+RNC,NAO_DIGITAL
+ROAS,MRKT
+ROI,NAO_DIGITAL
+ROS,AUTIND
+RPA,IT13
+RQE,NAO_DIGITAL
+RS-485,AUTIND
+RTSP,NAO_DIGITAL
+RUB,LOGOP
+RVP (garantia),NAO_DIGITAL
+RabbitMQ,IT07
+Racks,IT11
+Radar,DEPENDE
+Radiofrequência,NAO_DIGITAL
+Rainbowtec,PRODB
+Raio-X,NAO_DIGITAL
+Ramper,IT10
+Rapid7,IT09
+Rappi,LOGOP
+Rapport,NAO_DIGITAL
+Raspberry Pi,IT11
+Rastreamento veicular,LOGOP
+Rastrear,LOGOP
+Ravex,LOGOP
+Reach stacker,NAO_DIGITAL
+React,IT02
+React Native,IT02
+Realidade virtual,IT02
+Reatores,NAO_DIGITAL
+Reballing,NAO_DIGITAL
+Rebarbadora,NAO_DIGITAL
+Rebarbação,NAO_DIGITAL
+Rebitadeira,NAO_DIGITAL
+Rebobinadeira,NAO_DIGITAL
+Receita Federal,NAO_DIGITAL
+Receita previsível,NAO_DIGITAL
+Rech,IT10
+Recheadoras,NAO_DIGITAL
+Reclame Aqui,NAO_DIGITAL
+Reconhecimento facial,NAO_DIGITAL
+Recrutamento e seleção,NAO_DIGITAL
+Recuperação de crédito,NAO_DIGITAL
+Rede HFC,IT11
+Rede metro (Metro Ethernet),IT11
+Redes,DEPENDE
+Redes CAN,NAO_DIGITAL
+Redes L2/L3,IT11
+Redes TCP/IP,IT11
+Redes de computadores,IT11
+Redes industriais,AUTIND
+Redes móveis,IT11
+Redes neurais,IT05
+Redes sem fio,IT11
+Redes sociais,DEPENDE
+Redesim,FISC
+Redis,IT03
+Redsis,IT10
+Redutores,NAO_DIGITAL
+Redução de rupturas,NAO_DIGITAL
+Reels,MRKT
+Reforma tributária,NAO_DIGITAL
+Refrigeração,NAO_DIGITAL
+Registro COREN,NAO_DIGITAL
+Registro CREA,NAO_DIGITAL
+Registro em prontuário,NAO_DIGITAL
+Relatórios,NAO_DIGITAL
+Relatórios técnicos,NAO_DIGITAL
+Relações públicas,NAO_DIGITAL
+Relés,NAO_DIGITAL
+Relógio apalpador,NAO_DIGITAL
+Relógio comparador,NAO_DIGITAL
+Relógio comparador (súbito),NAO_DIGITAL
+Remarketing,MRKT
+Remedy,IT11
+Remote hands,IT11
+Renderização 3D,CAD3D
+Reportei,MRKT
+Reservatórios,NAO_DIGITAL
+Resinas,NAO_DIGITAL
+Resinas plásticas,NAO_DIGITAL
+Retificadores,NAO_DIGITAL
+Retrabalho de componentes eletrônicos,NAO_DIGITAL
+Retroescavadeira,NAO_DIGITAL
+Retrofit,NAO_DIGITAL
+Retífica,NAO_DIGITAL
+Retífica plana,NAO_DIGITAL
+Revenda Mais,IT10
+Revestimentos,NAO_DIGITAL
+Revit,CAD3D
+Rhinoceros,CAD3D
+RiSCAN Pro,CAD3D
+RioCard,PRODB
+Roblox Studio,IT01
+Robot Structural Analysis,CAD3D
+Robótica educacional,IT01
+Robôs industriais,AUTIND
+Rockwell,AUTIND
+Rodopar,IT10
+Rolamentos,NAO_DIGITAL
+Roletes,NAO_DIGITAL
+Rolo compactador,NAO_DIGITAL
+Rolo de pintura,NAO_DIGITAL
+Rolos compactadores,NAO_DIGITAL
+Romaneio,NAO_DIGITAL
+Ronda,IT10
+Rooftop (climatização),NAO_DIGITAL
+Rosqueadeira,NAO_DIGITAL
+Roteadores,IT11
+Roteamento de redes,IT11
+Rotinas administrativas,NAO_DIGITAL
+Rotogravura,NAO_DIGITAL
+Rotuladoras,NAO_DIGITAL
+Routeasy,LOGOP
+Router CNC,NAO_DIGITAL
+Roçadeira,NAO_DIGITAL
+Ruby,IT01
+Rugosímetro,NAO_DIGITAL
+Runway,GENAI
+Rádio,DEPENDE
+Rádio HT,NAO_DIGITAL
+Rádios (telecom),IT11
+Régua,NAO_DIGITAL
+S&OP,NAO_DIGITAL
+S+ (sistema SST),IT10
+SAC,NAO_DIGITAL
+SAC 4.0,NAO_DIGITAL
+SADT,NAO_DIGITAL
+SAE,NAO_DIGITAL
+SAFe,IT12
+SAM,FISC
+SAP,IT10
+SAP Activate,IT12
+SAP Analytics Cloud,IT04
+SAP BW,IT04
+SAP Business One,IT10
+SAP Commerce,IT02
+SAP FI,IT10
+SAP FI/CO,IT10
+SAP Fiori,IT10
+SAP LTMC,IT10
+SAP MDG,IT10
+SAP MM,IT10
+SAP PM,IT10
+SAP PP,IT10
+SAP PS,IT10
+SAP QM,IT10
+SAP S/4HANA,IT10
+SAP SD,IT10
+SAP SuccessFactors,IT10
+SAP TM,IT10
+SAP WM,IT10
+SAR2G,IT10
+SAS,IT05
+SASE,IT09
+SASSMAQ,NAO_DIGITAL
+SAT fiscal,FISC
+SAVI,PRODB
+SCA,IT09
+SCADA,AUTIND
+SCCM,IT11
+SCI Sistemas Contábeis,FISC
+SCI Único,FISC
+SD-WAN,IT11
+SDAI,NAO_DIGITAL
+SDCD,AUTIND
+SDH,IT11
+SDP3,NAO_DIGITAL
+SDR,NAO_DIGITAL
+SEDEX,NAO_DIGITAL
+SEDIF,FISC
+SEFIP,FISC
+SEI,PRODB
+SEM,MRKT
+SEO,MRKT
+SEP,NAO_DIGITAL
+SESMT,NAO_DIGITAL
+SFA (força de vendas),IT10
+SFP,IT11
+SG3,DEPENDE
+SGA,DEPENDE
+SGC (procedimento de concessionária),NAO_DIGITAL
+SGE,PRODB
+SGI,DEPENDE
+SGP,IT10
+SGQ,NAO_DIGITAL
+"SHE (segurança, saúde e meio ambiente)",NAO_DIGITAL
+SIAF,PRODB
+SIAPE,PRODB
+SICAF,PRODB
+SICRO,NAO_DIGITAL
+SIDI,FISC
+SIEG,FISC
+SIEM,IT09
+SIF,NAO_DIGITAL
+SIGA (saúde),PRODB
+SIGER,FISC
+SIGGA,IT10
+SIGOR,PRODB
+SINAN,PRODB
+SINAPI,NAO_DIGITAL
+SINIR,PRODB
+SIOPI,PRODB
+SIP,IT11
+SIPAT,NAO_DIGITAL
+SIPOC,NAO_DIGITAL
+SISPAV,PRODB
+SIURB,NAO_DIGITAL
+SKP,PRODB
+SKU,NAO_DIGITAL
+SLA,NAO_DIGITAL
+SLM (modelos de linguagem pequenos),GENAI
+SMART,DEPENDE
+SMED,NAO_DIGITAL
+SMS marketing,MRKT
+SMT,NAO_DIGITAL
+SMTP,IT11
+SNGPC,NAO_DIGITAL
+SNMP,IT11
+SOA,IT07
+SOAP,IT07
+SOAR,IT09
+SOC (sistema),IT10
+SOLID,IT07
+SOP,NAO_DIGITAL
+SOX,NAO_DIGITAL
+SPA (comex),IT10
+SPC/Serasa,NAO_DIGITAL
+SPDA,NAO_DIGITAL
+SPED,FISC
+SPED Contábil,FISC
+SPED ECD,FISC
+SPED ECF,FISC
+SPED Fiscal,FISC
+SPI,NAO_DIGITAL
+SPIN Selling,NAO_DIGITAL
+SPOT,LOGOP
+SPX,LOGOP
+SQL,IT03
+SQL Server,IT03
+SQLite,IT03
+SQMS,PRODB
+SRM,IT10
+SRS,NAO_DIGITAL
+SSH,IT06
+SSIS,IT03
+SSL,IT09
+SSMA,NAO_DIGITAL
+SSO,IT09
+SST,NAO_DIGITAL
+SSW,LOGOP
+STL,DEPENDE
+STM32,IT01
+STP,IT11
+STS,NAO_DIGITAL
+SUFRAMA,FISC
+SUS,NAO_DIGITAL
+SUSEP,NAO_DIGITAL
+SVN,IT06
+SaaS (segmento),NAO_DIGITAL
+SafeDoc,IT10
+Sage,FISC
+Saipos,LOGOP
+Sales Farma,LOGOP
+Salesforce,IT10
+Salesforce Marketing Cloud,MRKT
+Sandler,NAO_DIGITAL
+Sankhya,IT10
+Sascar,LOGOP
+Scala,IT01
+ScanReport,NAO_DIGITAL
+Scanner,DEPENDE
+Scanner automotivo,NAO_DIGITAL
+Scanner intraoral,NAO_DIGITAL
+Scanntech,NAO_DIGITAL
+Schenck,NAO_DIGITAL
+Schneider,AUTIND
+Scizer,NAO_DIGITAL
+Scratch,IT01
+Screaming Frog,MRKT
+Scripts,IT13
+Scrum,IT12
+Seaborn,IT05
+Secadora,NAO_DIGITAL
+Seccionadora,NAO_DIGITAL
+Sectofin,IT10
+Secullum,IT10
+Security+,IT09
+Segurança,DEPENDE
+Segurança alimentar,NAO_DIGITAL
+Segurança da informação,IT09
+Segurança de e-mail,IT09
+Segurança do paciente,NAO_DIGITAL
+Segurança do trabalho,NAO_DIGITAL
+Seladores,NAO_DIGITAL
+Selecionadora,NAO_DIGITAL
+Selecty,IT10
+Selenium,IT08
+Self-contained,NAO_DIGITAL
+Selo mecânico,NAO_DIGITAL
+Semantic Kernel,GENAI
+Semrush,MRKT
+Senior,IT10
+Sensores,NAO_DIGITAL
+SentinelOne,IT09
+Sequenciamento genético,NAO_DIGITAL
+Serasa,PRODB
+Serigrafia,NAO_DIGITAL
+Serra,NAO_DIGITAL
+Serra circular,NAO_DIGITAL
+Serra copo,NAO_DIGITAL
+Serra de fita,NAO_DIGITAL
+Serra fita,NAO_DIGITAL
+Serra mármore,NAO_DIGITAL
+Serralheria,NAO_DIGITAL
+Server,LOGOP
+Service desk,IT11
+ServiceNow,IT10
+Servidores,IT06
+Servo drives,NAO_DIGITAL
+Servomotores,NAO_DIGITAL
+Setup de máquinas,NAO_DIGITAL
+SharePoint,IT14
+Shein,LOGOP
+Shell Script,IT13
+Shiatsu,NAO_DIGITAL
+Shopee,LOGOP
+Shopee Ads,MRKT
+Shopify,LOGOP
+Shorts,MRKT
+SiTef,LOGOP
+Sicap,PRODB
+Siemens (CLP),AUTIND
+Siemens NX,CAD3D
+Siemens Sinumerik,AUTIND
+Sienge,IT10
+Sigem,CAD3D
+Sigma,PRODB
+Sigma Cloud,NAO_DIGITAL
+Sigo,IT10
+Silicone,NAO_DIGITAL
+Silk screen,NAO_DIGITAL
+SimaPro,IT05
+Simples Dental,IT10
+Simples Nacional,NAO_DIGITAL
+Sintegra,FISC
+Siscan,PRODB
+Siscarga,FISC
+Siscomex,FISC
+Sisplan,IT10
+Sistema Checkin,LOGOP
+Sistema ETA,DEPENDE
+Sistema Prisma,PRODB
+Sistema de agendamento,PRODB
+Sistema de cadastro,DEPENDE
+Sistema de chamados,IT11
+Sistema de compras,IT10
+Sistema de controle de estoque,LOGOP
+Sistema de entregas,LOGOP
+Sistema de estoque,LOGOP
+Sistema de folha de pagamento,IT10
+Sistema de freios,NAO_DIGITAL
+Sistema de gestão,IT10
+Sistema de gestão clínica,IT10
+Sistema de gestão de estoque,LOGOP
+Sistema de gestão escolar,IT10
+Sistema de gestão farmacêutica,IT10
+Sistema de gestão financeira,IT10
+Sistema de gestão imobiliária,IT10
+Sistema de gestão integrada (ISO),NAO_DIGITAL
+Sistema de manutenção,IT10
+Sistema de notas fiscais,FISC
+Sistema de ordens de serviço,PRODB
+Sistema de pesagem,NAO_DIGITAL
+Sistema de registro de vacinação,PRODB
+Sistema de vendas,LOGOP
+Sistema integrado,IT10
+Sistema tintométrico,NAO_DIGITAL
+Sistemas,DEPENDE
+Sistemas automatizados,NAO_DIGITAL
+Sistemas bancários,PRODB
+Sistemas contábeis,FISC
+Sistemas corporativos,DEPENDE
+Sistemas da Caixa,PRODB
+Sistemas da Justiça Eleitoral,PRODB
+Sistemas de RH,IT10
+Sistemas de atendimento,PRODB
+Sistemas de coletores (pó),NAO_DIGITAL
+Sistemas de combate a incêndio,NAO_DIGITAL
+Sistemas de energia CA/CC,NAO_DIGITAL
+Sistemas de estacionamento,PRODB
+Sistemas de exaustão,NAO_DIGITAL
+Sistemas de faturamento,DEPENDE
+Sistemas de gestão acadêmica,IT10
+Sistemas de projetos (Huawei),PRODB
+Sistemas de rastreamento,LOGOP
+Sistemas de reservas,PRODB
+Sistemas de segurança eletrônica,IT11
+Sistemas de transmissão,NAO_DIGITAL
+Sistemas de tribunais,PRODB
+Sistemas de vendas,DEPENDE
+Sistemas hospitalares,IT10
+Sistemas informatizados,PRODB
+Sistemas jurídicos,IT10
+Sistemas operacionais,IT11
+Sistemas pneumáticos,NAO_DIGITAL
+Sistemas supervisórios,AUTIND
+Sistemas web,PRODB
+Site,DEPENDE
+Six Sigma,NAO_DIGITAL
+Six Sigma Yellow Belt,NAO_DIGITAL
+SketchUp,CAD3D
+Skinbooster,NAO_DIGITAL
+Skype,PRODB
+Slack,PRODB
+Slim,IT10
+Slitter,NAO_DIGITAL
+Smart Portal,PRODB
+Smartphone,PRODB
+Snowflake,IT03
+SoD,IT09
+Social media,MRKT
+Social selling,MRKT
+Soft starter,NAO_DIGITAL
+Software,IT11
+Software RIP,DSGNG
+Software de diagnóstico,NAO_DIGITAL
+Softwares de monitoramento,DEPENDE
+Solda,NAO_DIGITAL
+Solda MIG/MAG,NAO_DIGITAL
+Solda SMD,NAO_DIGITAL
+Solda TIG,NAO_DIGITAL
+Solda com eletrodo revestido,NAO_DIGITAL
+Solda elétrica,NAO_DIGITAL
+Solda estanho,NAO_DIGITAL
+Solda ponto,NAO_DIGITAL
+Solda por projeção,NAO_DIGITAL
+Solda prata,NAO_DIGITAL
+Soldagem,NAO_DIGITAL
+Soldagem FCAW,NAO_DIGITAL
+Soldagem MIG/MAG,NAO_DIGITAL
+Soldagem THT,NAO_DIGITAL
+Soldagem TIG,NAO_DIGITAL
+Soldagem com eletrodo revestido,NAO_DIGITAL
+Soldagem de componentes eletrônicos,NAO_DIGITAL
+Soldagem por arco submerso,NAO_DIGITAL
+Solibri,CAD3D
+Solid Edge,CAD3D
+SolidWorks,CAD3D
+SolidWorks PDM,CAD3D
+Solution Selling,NAO_DIGITAL
+Solventes,NAO_DIGITAL
+Sondas,NAO_DIGITAL
+Sonorização,NAO_DIGITAL
+Sophos,IT09
+Soprador,NAO_DIGITAL
+Soprador térmico,NAO_DIGITAL
+Sopradora,NAO_DIGITAL
+Sorter,LOGOP
+Spark,IT03
+Spin Go,NAO_DIGITAL
+Splunk,IT09
+Spot Quote Tool,LOGOP
+Spotfire,IT04
+Spring Boot,IT01
+Spring Framework,IT01
+Spring Security,IT01
+Sprinklers,NAO_DIGITAL
+Sprinklr,MRKT
+Star-CCM+,CAD3D
+Start-up de equipamentos,NAO_DIGITAL
+Storage,IT06
+Stored procedures,IT03
+Stories,MRKT
+Storytelling,MRKT
+Strategic sourcing,NAO_DIGITAL
+Streaming,PRODB
+Streamlit,IT04
+Sub-redes em nuvem,IT06
+Subestação,NAO_DIGITAL
+Sublimação,NAO_DIGITAL
+Suitability,NAO_DIGITAL
+Sults,IT12
+Supabase,IT02
+Superlógica,IT10
+Suporte a smartphones,IT11
+Suporte básico de vida,NAO_DIGITAL
+Suporte remoto,IT11
+Suporte técnico de TI,IT11
+Suspensão,NAO_DIGITAL
+Swagger,IT07
+Swift,IT02
+Switcher de vídeo,NAO_DIGITAL
+Switches,IT11
+Sympla,PRODB
+Synchro,FISC
+Synergis,NAO_DIGITAL
+Syonet,IT10
+Syonet CRM,IT10
+Systêxtil,IT10
+Síntese,LOGOP
+Sólides,IT10
+TAG (controle de acesso),NAO_DIGITAL
+TAP (rede HFC),IT11
+TCO,NAO_DIGITAL
+TCP/IP,IT11
+TCPO,NAO_DIGITAL
+TDD,IT08
+TDE II,NAO_DIGITAL
+TEA,NAO_DIGITAL
+TEF,LOGOP
+TETRA,IT11
+TIA Portal,AUTIND
+TIFF,DSGNG
+TIR,NAO_DIGITAL
+TISAX,IT09
+TISS,NAO_DIGITAL
+TJRJ,PRODB
+TL++,IT01
+TMA,NAO_DIGITAL
+TME,NAO_DIGITAL
+TMS,LOGOP
+TOGAF,IT07
+TOTVS,IT10
+TOTVS Datasul,IT10
+TOTVS Protheus,IT10
+TOTVS RM,IT10
+TOTVS RM Labore,IT10
+TP-Link,IT11
+TPM,NAO_DIGITAL
+TQS,CAD3D
+TSO (mainframe),IT06
+TTD 409,NAO_DIGITAL
+TTD 410,NAO_DIGITAL
+TTI,NAO_DIGITAL
+TTS (texto para fala),GENAI
+TUSS,NAO_DIGITAL
+TV (telecom),IT11
+TVs,NAO_DIGITAL
+Tabela AMB,NAO_DIGITAL
+Tabela SIMPRO,NAO_DIGITAL
+Tableau,IT04
+Tablet,PRODB
+Tablets,IT11
+Tacômetro,NAO_DIGITAL
+Tagme,PRODB
+Tags,DEPENDE
+Tailwind CSS,IT02
+Talha,NAO_DIGITAL
+Talismã,IT10
+Tanques,NAO_DIGITAL
+Tasy,IT10
+Tax One,FISC
+TaxOne,FISC
+TeamViewer,IT11
+Teamcenter,CAD3D
+Tear circular,NAO_DIGITAL
+TecDoc,LOGOP
+TecFood,IT10
+Tech Team (sistema),PRODB
+Tecidos técnicos,NAO_DIGITAL
+Teclado,NAO_DIGITAL
+Tecwin,FISC
+Tekla Structures,CAD3D
+Teknisa,IT10
+Telecom (segmento),NAO_DIGITAL
+Telecomunicações,IT11
+Telecontrol,IT10
+Telefone,NAO_DIGITAL
+Telefonia,IT11
+Telefonia IP,IT11
+Telefonia móvel (produtos),NAO_DIGITAL
+Telemarketing,NAO_DIGITAL
+Telemedicina,NAO_DIGITAL
+Telemetria de frota,LOGOP
+Teleport,IT10
+TensorFlow,IT05
+Terapia cognitivo-comportamental,NAO_DIGITAL
+Terapia intensiva,NAO_DIGITAL
+Terapia ocupacional,NAO_DIGITAL
+Terapias integrativas,NAO_DIGITAL
+Terapias manuais,NAO_DIGITAL
+Terminal Server,IT06
+Termoformadora,NAO_DIGITAL
+Termografia,NAO_DIGITAL
+Termostatos,NAO_DIGITAL
+Termômetro,NAO_DIGITAL
+Terraform,IT06
+Tesoura de poda,NAO_DIGITAL
+Tesouras,NAO_DIGITAL
+Tesseg,PRODB
+TestRail,IT08
+Testador de cabos,IT11
+Testador de rede,IT11
+Teste de hipot,NAO_DIGITAL
+Teste de leakage (vazamento de sinal),IT11
+Testes,DEPENDE
+Testes A/B,MRKT
+Testes automatizados,IT08
+Testes de continuidade,NAO_DIGITAL
+Testes de estanqueidade,NAO_DIGITAL
+Testes de funcionamento,NAO_DIGITAL
+Testes de pressão,NAO_DIGITAL
+Testes de sinal óptico,IT11
+Texturas,NAO_DIGITAL
+Thomson Reuters (Domínio),FISC
+Threads,MRKT
+Ticket Log,LOGOP
+TikTok,MRKT
+TikTok Ads,MRKT
+TikTok Shop,LOGOP
+Tinta acrílica,NAO_DIGITAL
+Tintas automotivas,NAO_DIGITAL
+Tiny ERP,IT10
+Tituladores,NAO_DIGITAL
+Tocha,NAO_DIGITAL
+TomTicket,IT11
+Tomcat,IT06
+Tomografia computadorizada,NAO_DIGITAL
+TopPonto,IT10
+TopSolid,CAD3D
+Topograph,CAD3D
+Torno,NAO_DIGITAL
+Torno CNC,NAO_DIGITAL
+Torno convencional,NAO_DIGITAL
+Torno de freio,NAO_DIGITAL
+Torno mecânico,NAO_DIGITAL
+Torno revólver,NAO_DIGITAL
+Torquímetro,NAO_DIGITAL
+Torres de resfriamento,NAO_DIGITAL
+Tosa,NAO_DIGITAL
+Totem,IT11
+Toxina botulínica,NAO_DIGITAL
+Toyota,NAO_DIGITAL
+Traceroute,IT11
+Trade Force,LOGOP
+Trade Pro,LOGOP
+Trade marketing,NAO_DIGITAL
+Tradeview,PRODB
+Trafegus,LOGOP
+Transceptores,IT11
+Transfer (estamparia),NAO_DIGITAL
+Transfer pricing,NAO_DIGITAL
+Transformadores,NAO_DIGITAL
+Transformers (Hugging Face),IT05
+Transmissores,NAO_DIGITAL
+Transpaleteira,NAO_DIGITAL
+Transportadores,NAO_DIGITAL
+Traqueostomia,NAO_DIGITAL
+Trator,NAO_DIGITAL
+Trator cortador,NAO_DIGITAL
+Trator de esteira,NAO_DIGITAL
+Tray,LOGOP
+Traçador de altura,NAO_DIGITAL
+Treinamento funcional,NAO_DIGITAL
+Trello,IT12
+Trena,NAO_DIGITAL
+Tribologox,IT10
+Trincha,NAO_DIGITAL
+Trinks,IT10
+Tripé,NAO_DIGITAL
+Trizy,LOGOP
+Troca de peças,NAO_DIGITAL
+Trocador de pneus,NAO_DIGITAL
+Troubleshooting de redes,IT11
+Trumpf,NAO_DIGITAL
+Tubulações,NAO_DIGITAL
+Tupia,NAO_DIGITAL
+TypeScript,IT02
+Técnicas de vendas,NAO_DIGITAL
+Técnico de enfermagem,NAO_DIGITAL
+Técnico em análises clínicas,NAO_DIGITAL
+Técnico em laboratório,NAO_DIGITAL
+Técnico em patologia clínica,NAO_DIGITAL
+Técnico em saúde bucal,NAO_DIGITAL
+UAN,NAO_DIGITAL
+UAU,IT10
+UFW,IT09
+UGC,MRKT
+UHPLC-MS,NAO_DIGITAL
+UI,DSGN
+UML,IT07
+UPLC,NAO_DIGITAL
+URA,IT11
+USB,IT11
+UV,NAO_DIGITAL
+UX,DSGN
+Uber,LOGOP
+Ubiquiti,IT11
+UiPath,IT13
+Ultracongelador,NAO_DIGITAL
+Ultraformer,NAO_DIGITAL
+Ultrassom,NAO_DIGITAL
+Ultrassonografia,NAO_DIGITAL
+Ultrasystem,NAO_DIGITAL
+UniFi,IT11
+Unico People,IT10
+Unicont,FISC
+Unity,IT02
+Unix,IT06
+Urinálise,NAO_DIGITAL
+Urna eletrônica,NAO_DIGITAL
+Usinagem,NAO_DIGITAL
+Usinagem multieixos,NAO_DIGITAL
+V-Ray,CAD3D
+V360,IT10
+VB.NET,IT01
+VBA,IT13
+VBScript,IT13
+VDA,NAO_DIGITAL
+VDA 6.3,NAO_DIGITAL
+VDI,IT06
+VHF/UHF,IT11
+VHSYS,IT10
+VITS,GENAI
+VLAN,IT11
+VMS (CFTV),IT11
+VMware,IT06
+VPL,NAO_DIGITAL
+VPN,IT09
+VPO (vale-pedágio),FISC
+VPS,IT06
+VR,DEPENDE
+VRE,FISC
+VRF (climatização),NAO_DIGITAL
+VS Code,IT01
+VSAM,IT03
+VSM,NAO_DIGITAL
+VTEX,LOGOP
+Vacuômetro,NAO_DIGITAL
+Vagas.com,IT10
+Vale-pedágio,NAO_DIGITAL
+Valkey,IT03
+Valuation,NAO_DIGITAL
+Vassouras,NAO_DIGITAL
+Vec Fleet,LOGOP
+Vecfleet,LOGOP
+Veeam,IT06
+Venda porta a porta,NAO_DIGITAL
+Vendas B2B,NAO_DIGITAL
+Vendas consultivas,NAO_DIGITAL
+Ventiladores mecânicos,NAO_DIGITAL
+Ventosaterapia,NAO_DIGITAL
+Veo,GENAI
+Vernizes,NAO_DIGITAL
+Veículo próprio,NAO_DIGITAL
+Veículos Scania,NAO_DIGITAL
+Via (marketplace),LOGOP
+ViaNuvem,PRODB
+Videoconferência,PRODB
+Vidros elétricos,NAO_DIGITAL
+Virtualização,IT06
+Visio,IT14
+Visual Basic 6,IT01
+Visual Law,NAO_DIGITAL
+Visual Studio,IT01
+Visual merchandising,NAO_DIGITAL
+Visão computacional,IT05
+Vitrificação,NAO_DIGITAL
+Vitrine Infinita,LOGOP
+VoIP,IT11
+Vobi,IT10
+Volare,IT14
+Volkswagen,NAO_DIGITAL
+Volpe,IT10
+Voltímetro,NAO_DIGITAL
+Volvo,NAO_DIGITAL
+Vue.js,IT02
+Vácuo em refrigeração,NAO_DIGITAL
+Válvula APU,NAO_DIGITAL
+Válvulas,NAO_DIGITAL
+Vídeo,NAO_DIGITAL
+WAF,IT09
+WAN,IT11
+WAV,DSGNG
+WBS (EAP),NAO_DIGITAL
+WCL,NAO_DIGITAL
+WCM,NAO_DIGITAL
+WEG (CLP),AUTIND
+WK Radar,IT10
+WLAN,IT11
+WMS,LOGOP
+WMS/TMS,LOGOP
+WPI,NAO_DIGITAL
+WPS (estacionamento),PRODB
+WSYS,IT10
+Waterfall,IT12
+Waze,PRODB
+Wazuh,IT09
+We Handle,PRODB
+WeChat,PRODB
+Web API (.NET),IT02
+Web design,IT02
+Web services,IT07
+WebChat,IT13
+WebSphere,IT07
+Webflow,IT02
+Webhooks,IT07
+Webmotors,MRKT
+WhatsApp,DEPENDE
+WhatsApp Business,MRKT
+WhatsApp Web,PRODB
+Wi-Fi,IT11
+WildFly,IT06
+WinCC,AUTIND
+Windchill,CAD3D
+Windows,IT11
+Windows 365,PRODB
+Windows Forms,IT01
+Windows Server,IT06
+Winker,IT10
+Winthor,IT10
+Wireframes,DSGN
+Wireshark,IT11
+Wix,IT02
+WooCommerce,LOGOP
+Word,PRODB
+WordPress,IT02
+Workday,IT10
+X (Twitter),MRKT
+XCMG,NAO_DIGITAL
+XGBoost,IT05
+XLR,NAO_DIGITAL
+XML,DEPENDE
+XP,DEPENDE
+XTAG,LOGOP
+XTTS,GENAI
+Xray,IT08
+YMS,LOGOP
+Yaskawa,AUTIND
+York,NAO_DIGITAL
+YouTube,MRKT
+ZEEV,IT10
+ZTE,IT11
+ZTNA,IT09
+ZW3D,CAD3D
+ZWCAD,CAD3D
+Zabbix,IT06
+ZapSign,PRODB
+Zapier,IT13
+Zendesk,IT10
+Zenvia,IT10
+Zephyr,IT08
+Zero Trust,IT09
+Zimbra,IT11
+Zoho CRM,IT10
+Zoom,PRODB
+Zumba,NAO_DIGITAL
+Zycus,IT10
+dbt,IT03
+e-CAC,FISC
+e-Clic,DEPENDE
+e-Proc,PRODB
+e-SAJ,PRODB
+eConsignado,FISC
+eDrawings,CAD3D
+eGate,DEPENDE
+eGestor,IT10
+eKyte,IT12
+eLaw,IT10
+eSocial,FISC
+exocad,CAD3D
+gRPC,IT07
+iFood,LOGOP
+iModulo,NAO_DIGITAL
+iOS,DEPENDE
+iPhone,IT11
+iptables,IT09
+jQuery,IT02
+k6,IT08
+mLabs,MRKT
+macOS,IT11
+n8n,IT13
+pHmetro,NAO_DIGITAL
+pfSense,IT09
+pgvector,GENAI
+scikit-learn,IT05
+spaCy,IT05
+uMov.me,LOGOP
+vMix,DSGNG
+wiTECH,NAO_DIGITAL
+xDSL,IT11
+xUnit,IT08
+z/OS (mainframe),IT06
+Áudio,NAO_DIGITAL
+Índices econômicos,NAO_DIGITAL

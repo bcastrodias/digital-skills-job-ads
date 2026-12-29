@@ -1,0 +1,4 @@
+comparison,pooled_f1,pooled_f1_ci95,mean_jaccard_all_ads,mean_jaccard_all_ads_ci95,mean_jaccard_ads_with_a_skill,mean_jaccard_ads_with_a_skill_ci95,identical_sets,identical_sets_ci95,identical_sets_weighted,identical_sets_weighted_ci95,identical_sets_ads_with_a_skill,ads_with_a_skill,items_annotator_1,items_annotator_2,items_in_common
+literal,0.5914,0.549 to 0.632,0.6914,0.661 to 0.721,0.4715,0.428 to 0.512,0.548,0.510 to 0.584,0.7065,0.667 to 0.743,0.226,292,1154,1203,697
+canonical only,0.8317,0.803 to 0.858,0.8589,0.837 to 0.881,0.7462,0.710 to 0.783,0.72,0.686 to 0.754,0.8432,0.814 to 0.870,0.4964,278,1007,1078,867
+harmonised,0.7641,0.734 to 0.793,0.7983,0.773 to 0.823,0.6474,0.608 to 0.685,0.616,0.580 to 0.652,0.7702,0.735 to 0.803,0.3287,286,1167,1207,907

@@ -1,0 +1,29 @@
+measure,value
+census ads with a valid answer,367684.0
+ads in which the model returned at least one term,137924.0
+terms returned (mentions),379402.0
+mentions with no piece in the dictionary (%),6.7
+ads with a term in which some term is unknown (%),14.2
+distinct unknown terms,7814.0
+unknown terms in one ad only,5042.0
+unknown terms in 10 ads or more (queue),301.0
+unknown terms in 50 ads or more,57.0
+2026-08: ads,82065.0
+2026-08: unknown mentions (%),6.6
+"2026-08: ads with an unknown term, per thousand ads",53.7
+2026-09: ads,91464.0
+2026-09: unknown mentions (%),6.9
+"2026-09: ads with an unknown term, per thousand ads",56.1
+2026-10: ads,98059.0
+2026-10: unknown mentions (%),6.9
+"2026-10: ads with an unknown term, per thousand ads",53.1
+unknown terms: 10+ ads in October and none in August (enter),8.0
+unknown terms: 10+ ads in August and none in October (leave),1.0
+dictionary skills: 10+ ads in October and none in August (enter),0.0
+dictionary skills: 10+ ads in August and none in October (leave),1.0
+unknown terms with 30+ ads in Aug+Oct: tested,40.0
+unknown terms: rate rises from August to October (BH 5%),5.0
+unknown terms: rate falls from August to October (BH 5%),6.0
+dictionary skills with 30+ ads in Aug+Oct: tested,393.0
+dictionary skills: rate rises (BH 5%),9.0
+dictionary skills: rate falls (BH 5%),37.0

@@ -1,0 +1,914 @@
+term,ads,was_genai_in_dictionary
+canais digitais,82,False
+online,68,False
+tecnologia,45,False
+digitais,34,False
+plataformas,29,False
+digital,28,False
+plataforma,26,False
+suporte,21,False
+pacote,17,False
+de dados,17,False
+arquivos fisicos e digitais,13,False
+dados,13,False
+bases de dados,11,False
+tickets,9,False
+base de dados,9,False
+inteligencia artificial,9,True
+videos,8,False
+canais,8,False
+remoto,7,False
+fisicos e digitais,7,False
+criacao,6,False
+chatgpt,6,True
+maquinas,6,False
+ferramenta,6,False
+controle,6,False
+edicao,6,False
+on line,6,False
+campanhas,6,False
+documentos fisicos e digitais,6,False
+gemini,5,True
+claude,5,True
+plataforma digital,5,False
+backups,5,False
+service,5,False
+copilot,5,True
+arquivos digitais,5,False
+backlog,5,False
+eletronicas,5,False
+portais,5,False
+eletronico,4,False
+trafego,4,False
+feed,4,False
+power,4,False
+links,4,False
+packs,4,False
+frameworks,4,False
+de acesso,4,False
+loja virtual,4,False
+plataformas de vendas,4,False
+chats,4,False
+plataforma online,4,False
+apps,4,False
+e digitais,4,False
+trade,4,False
+plataforma da marca,4,False
+automacoes,4,False
+configuracao de eleicoes comunitarias,4,False
+proprio,4,False
+eletronicos,4,False
+atendimento digital,4,False
+formulas,4,False
+desenvolvimento,4,False
+formatacao,4,False
+plataforma direcionada,4,False
+virtuais,4,False
+remota,3,False
+canais online,3,False
+live,3,False
+diagramas,3,False
+tabelas,3,False
+workflows,3,False
+base dados,3,False
+telas,3,False
+fixo,3,False
+dispositivos digitais,3,False
+cold,3,False
+briefings,3,False
+parametrizacoes,3,False
+interfaces,3,False
+banco,3,False
+suporte aos usuarios,3,False
+de controle,3,False
+plataformas de delivery,3,False
+sites,3,False
+conteudo digital,3,False
+gestao,3,False
+maquina,3,False
+arquivos,3,False
+playbooks,3,False
+computacao,3,False
+conteudo,3,False
+excell,3,False
+protocolos,3,False
+plataformas de emprego,3,False
+programas,3,False
+tecnologias,3,False
+base de conhecimento,3,False
+prompts,3,False
+tecnico,3,False
+sociais,3,False
+tik,3,False
+acessos,3,False
+meios digitais,3,False
+midias,3,False
+modulos,2,False
+anuncios,2,False
+imagem,2,False
+analogica,2,False
+de estoque,2,False
+estrategias,2,False
+de gestao,2,False
+interfaces graficas,2,False
+wobblers,2,False
+msoutlook,2,False
+plug in,2,False
+online offline,2,False
+studio,2,False
+campanhas online,2,False
+foruns,2,False
+mi,2,False
+templates,2,False
+de videos,2,False
+maker,2,False
+larga,2,False
+fiscal,2,False
+linguagem,2,False
+plataformas internas,2,False
+push notification,2,False
+plataformas de gestao de base,2,False
+leads,2,False
+servidor,2,False
+virtual,2,False
+mercado,2,False
+plataformas de divulgacao,2,False
+gpsvc,2,False
+renderizacao,2,False
+optica,2,False
+plataformas de,2,False
+baixar,2,False
+canal de,2,False
+plataformas do setor de turismo,2,False
+portal de multas,2,False
+contactless,2,False
+links ao,2,False
+gerenciamento de filas,2,False
+pipelines de dados,2,False
+box,2,False
+social,2,False
+codigo,2,False
+de desenvolvimento online,2,False
+sdwan,2,False
+datacenter,2,False
+sites de,2,False
+tabloides,2,False
+edicao de imagens e videos,2,False
+informatizado,2,False
+arquivos fisicos,2,False
+relacionais,2,False
+edicoes de videos,2,False
+midia digital,2,False
+configuracao de,2,False
+edicao de imagens,2,False
+plataformas e,2,False
+datamine,2,False
+midias socias,2,False
+urnas,2,False
+login,2,False
+firestore,2,False
+backend,2,False
+framework,2,False
+informatizados,2,False
+suporte basico,2,False
+segway,2,False
+portal,2,False
+videos curtos,2,False
+vercel,2,False
+maquinas virtuais,2,False
+plataformas de atendimento,2,False
+graphics,2,False
+whats,2,False
+call,2,False
+bancos de talentos,2,False
+central telefonica,2,False
+informatizada,2,False
+midias digitais,2,False
+vendas online,2,False
+editar videos,2,False
+plataformas governamentais,2,False
+moveis,2,False
+painel de controle,2,False
+citrus pod,2,False
+da empresa,2,False
+plataformas utilizadas pela empresa,2,False
+repetidores,2,False
+baixa de imagem,2,False
+pontos de,2,False
+migrations,2,False
+de edicao grafica,1,False
+impressao flexografica,1,False
+siat,1,False
+editar,1,False
+lives de,1,False
+de portoes,1,False
+alarmes.acompanhar,1,False
+backlog tecnico,1,False
+coding vibe coding,1,False
+inteligencia,1,False
+plataforma de desenvolvimento online,1,False
+gestao de,1,False
+ias,1,False
+moveo.ia,1,False
+claude code,1,True
+modulacoes tdm psk fm,1,False
+edicoes,1,False
+imagens e videos,1,False
+campanhas digitais,1,False
+script,1,False
+externo,1,False
+suporte local e remoto,1,False
+acess points,1,False
+cabeamentos,1,False
+managed identity,1,False
+peering,1,False
+ambientes on premises,1,False
+replica set,1,False
+nsg,1,False
+vnets,1,False
+key vault,1,False
+on premises,1,False
+quizzes,1,False
+enquetes,1,False
+directs,1,False
+administrativos,1,False
+one,1,False
+documentos,1,False
+servicos digitais,1,False
+ativ,1,False
+fisico,1,False
+terminal de dados,1,False
+rastreador,1,False
+giga de teste,1,False
+processamento de imagens,1,False
+incendiarios,1,False
+gestao de acessos,1,False
+matrizes,1,False
+banco de imagens,1,False
+acesso,1,False
+portais de licitacao,1,False
+host,1,False
+visuais,1,False
+revops,1,False
+bis comerciais,1,False
+pbis,1,False
+portaria virtual,1,False
+moderacao,1,False
+tecnicos,1,False
+gi,1,False
+plataforma em,1,False
+mkt,1,False
+master data,1,False
+operacao digital,1,False
+effort,1,False
+portais de operadoras,1,False
+saude,1,False
+workflow designer,1,False
+doc gen,1,False
+esignature,1,False
+data sul,1,False
+robo,1,False
+de conexao,1,False
+editor,1,False
+full,1,False
+queries,1,False
+patch,1,False
+enis,1,False
+eips,1,False
+tables,1,False
+formulas basicas intermediarias,1,False
+vendas on line,1,False
+screen,1,False
+backlog operacional,1,False
+petrarca,1,False
+cde,1,False
+comum de dados,1,False
+books,1,False
+semc,1,False
+vendas,1,False
+plataforma de controle de pessoal exclusiva,1,False
+bmc helix,1,False
+repositorio,1,False
+plataforma de vendas,1,False
+automatizados,1,False
+plataforma exclusiva,1,False
+portal da montadora,1,False
+gerenciadores,1,False
+digitar,1,False
+blog,1,False
+joins,1,False
+full stack,1,False
+protocolos de comunicacao,1,False
+aplicacoes embarcadas,1,False
+integracao,1,False
+agendamento eletronico,1,False
+linguagem de dados,1,False
+de comandos,1,False
+chatcpt gemini,1,False
+dev fullstack,1,False
+modulo de entradas do,1,False
+de chamados,1,False
+plataformas de gestao de pedidos,1,False
+perdas,1,False
+preenchimento,1,False
+governanca de dados,1,False
+treinamentos online,1,False
+arquivos editaveis,1,False
+plataforma da macbook,1,False
+paga,1,False
+plataformas de apontamento operacional,1,False
+nossos sites,1,False
+xpt,1,False
+modulos contabeis,1,False
+modulo contabil,1,False
+migracao,1,False
+navegacao simples,1,False
+process,1,False
+basicas de computacao,1,False
+portais cattalini sanri bianchini,1,False
+fertisanta,1,False
+gerenciamento de arquivos,1,False
+bases,1,False
+estruturado,1,False
+freshservice,1,False
+ccure,1,False
+dgs,1,False
+patching logico,1,False
+poly,1,False
+suporte field,1,False
+logitech,1,False
+dispositivos moveis,1,False
+postagens,1,False
+vim,1,False
+onboardings,1,False
+canais de atendimento digitais,1,False
+rhino,1,False
+acompanhamento,1,False
+plataforma interna,1,False
+arquivo fisico e digital,1,False
+hardwares,1,False
+mkt digital mkt,1,False
+arquivo de rmf,1,False
+escalation,1,False
+sites terceiros,1,False
+microservico,1,False
+de codigo,1,False
+redux,1,False
+fieb,1,False
+plugins,1,False
+scritps de implantacao,1,False
+creator,1,False
+visao,1,False
+genai llms,1,False
+embeddings,1,True
+bancos relacionais,1,False
+de pipelines,1,False
+rag,1,True
++,1,False
+antifraude,1,False
+presenciais,1,False
+analogica e digital,1,False
+mov avi,1,False
+arena resolume,1,False
+matriciamento fisico e virtual,1,False
+ndi,1,False
+audacity,1,False
+blackmagic,1,False
+proac,1,False
+transferegov.br,1,False
+salic,1,False
+bid,1,False
+formulas basicas,1,False
+gearless,1,False
+campanhas de anuncios,1,False
+plataforma para,1,False
+navegacao,1,False
+plataformas de cashback beneficios,1,False
+warehouse,1,False
+ambiente de dados,1,False
+dataflows gen2,1,False
+lakehouse,1,False
+plataformas de dados,1,False
+data lakes,1,False
+onelake,1,False
+data factory pipelines,1,False
+athena,1,False
+solventum,1,False
+key accounts,1,False
+plataforma global de hospedagem,1,False
+conteudos digitais,1,False
+brainstormings,1,False
+information management,1,False
+laicms,1,False
+contribuicoes,1,False
+financeiro,1,False
+links de pagamento,1,False
+central analitica,1,False
+on base,1,False
+workbooking,1,False
+plataformas de gestao,1,False
+3pm,1,False
+ilhas de edicao,1,False
+conversao de videos,1,False
+formatos de midia,1,False
+xdcam,1,False
+workflows de,1,False
+upload,1,False
+ferramenta de gestao,1,False
+pilar,1,False
+loja integrada,1,False
+virus,1,False
+cadastramento,1,False
+de midias,1,False
+e motion,1,False
+formatos verticais,1,False
+imput,1,False
+enlaces de dados,1,False
+atm,1,False
+atms,1,False
+branches,1,False
+websockets,1,False
+signalr,1,False
+protobuf,1,False
+de inteligencia artificial,1,False
+codificacao,1,False
+configuracao,1,False
+reconhecimento,1,False
+website,1,False
+atualizacao,1,False
+templates institucionais,1,False
+fria,1,False
+coil,1,False
+eol,1,False
+processual,1,False
+mundo digital,1,False
+produsoft,1,False
+de gestao de frota,1,False
+videochamada,1,False
+servicos,1,False
+visualizacoes,1,False
+dataflow,1,False
+plataforma de ensino,1,False
+plataformas de aprendizagem,1,False
+brochurista,1,False
+lancamento de informacoes,1,False
+de pagamento,1,False
+flow,1,False
+landing,1,False
+ciberseguranca,1,False
+sonicwall,1,False
+endpoints,1,False
+plataforma de indique e multiplique,1,False
+pacote de,1,False
+de documentos,1,False
+videoconferencias,1,False
+plataforma e notariado,1,False
+processos digitais,1,False
+configuracao de reconhecimento,1,False
+maker robotica,1,False
+catalogo eletronico,1,False
+artificial,1,False
+central,1,False
+agendas online,1,False
+playbook,1,False
+showroom,1,False
+plataformas online,1,False
+de vendas online,1,False
+videochamadas,1,False
+parametrizacao,1,False
+plataformas de gerenciamento de,1,False
+acesso a,1,False
+plataformas de comunicacao interna,1,False
+toolk,1,False
+gcss,1,False
+sps,1,False
+deswik.cad,1,False
+commvault,1,False
+spam,1,False
+network,1,False
+solarwinds,1,False
+dinamico,1,False
+trunking,1,False
+jeager,1,False
+promotheus,1,False
+loki,1,False
+links redundantes,1,False
+librenms,1,False
+plataformas de videos curtos,1,False
+plataformas de controle,1,False
+configuracao inicial,1,False
+legalone,1,False
+cobmais,1,False
+comunidade online,1,False
+lives,1,False
+plataformas de informacao,1,False
+conteudos,1,False
+ambientes de dados,1,False
+synapse,1,False
+listas manuais,1,False
+manusis,1,False
+tes,1,False
+configurador de,1,False
+cronoanalise,1,False
+mmedir,1,False
+editar conteudos visuais,1,False
+brand,1,False
+hay,1,False
+meios remotos,1,False
+plataforma global,1,False
+e consignado,1,False
+interfaces de usuario,1,False
+ambientes de deploy,1,False
+people,1,False
+cidadania digital,1,False
+pensamento computacional,1,False
+documentos fiscais eletronicos,1,False
+da informacao,1,False
+thumbnails,1,False
+edicao de tela dividida,1,False
+plataformas de atendimento orgaos reguladores,1,False
+levantamento de requisitos,1,False
+tavi,1,False
+formularios,1,False
+urnas eletronicas,1,False
+cattools,1,False
+so,1,False
+si,1,False
+siago,1,False
+rakuten versao 1.7,1,False
+atendimentos remotos,1,False
+swot,1,False
+fio,1,False
+desenhos,1,False
+sc saude,1,False
+logico de comando,1,False
+gpsvc download,1,False
+ebooks,1,False
+mecanismos de busca,1,False
+cadastro de clientes,1,False
+suporte presencial,1,False
+cliente,1,False
+cartas ted,1,False
+posts,1,False
+publicacoes,1,False
+impulsionamento,1,False
+academicos,1,False
+ams,1,False
+interfaces homem maquina,1,False
+logicos,1,False
+logicos programaveis,1,False
+sirius,1,False
+pitram,1,False
+wenco,1,False
+fast2mine,1,False
+modular mining,1,False
+centrais de atendimento,1,False
+wm,1,False
+operacionais,1,False
+de incendio,1,False
+grupos,1,False
+target,1,False
+portal do cejam,1,False
+portal do,1,False
+geracao de midias,1,False
+portais corporativos,1,False
+avetta,1,False
+jedox,1,False
+br group,1,False
+push notifications,1,False
+processamento,1,False
+background services,1,False
+gerenciamento,1,False
+respostas,1,False
+crashlytics,1,False
+getx,1,False
+por imagem,1,False
+banda,1,False
+manuais,1,False
+411,1,False
+blogs,1,False
+portal de atendimento,1,False
+planificacao de,1,False
+tributos,1,False
+premier,1,False
+banners,1,False
+after efects,1,False
+instalados,1,False
+vdmax,1,False
+plataformas de anuncios,1,False
+plataformas de midia digital,1,False
+formato,1,False
+gestao de conteudo,1,False
+tecnologia da informacao,1,False
+dinabox,1,False
+online captacao,1,False
+webinares,1,False
+redacao,1,False
+inbox,1,False
+copy,1,False
+tagueamento,1,False
+ambiente online,1,False
+boxes,1,False
+interfy,1,False
+telefonico,1,False
+modulares,1,False
+clique retire,1,False
+apps de entrega,1,False
+versionamento de codigo,1,False
+comunidades digitais,1,False
+publicidade digital,1,False
+orms,1,False
+neon,1,False
+typeorm,1,False
+tuning,1,False
+performance,1,False
+tratamento de fotografias,1,False
+plataformas de aprendizado online,1,False
+canal varejo,1,False
+pdvs,1,False
+modulos fiscais.conhecimento,1,False
+informaticaexcel,1,False
+geracao,1,False
+plataforma lopes,1,False
+suporte ao usuario,1,False
+legendas lettering,1,False
+podcast,1,False
+edicao para,1,False
+wgsn,1,False
+mintel,1,False
+executive summaries,1,False
+plataformas de mercado,1,False
+digital online,1,False
+plataforma tibco,1,False
+tibco,1,False
+deploys tibco,1,False
+mq solace,1,False
+tibco ftl,1,False
+tibco activematrix businessworks,1,False
+container edition,1,False
+sites corporativos,1,False
+contgestao,1,False
+locaweb,1,False
+veri,1,False
+ciee,1,False
+seculum,1,False
+estacionamento,1,False
+oamarelinho,1,False
+extranet,1,False
+estacoes de trabalho,1,False
+redesenhar,1,False
+vetorizar,1,False
+anaplan,1,False
+2d,1,False
+linguagens multimidia,1,False
+pit,1,False
+listas,1,False
+status whats,1,False
+adls,1,False
+delta,1,False
+lakeflow,1,False
+asset bundles,1,False
+unit catalog,1,False
+delta live tables,1,False
+portais governamentais,1,False
+consumidor.gov.br,1,False
+databooks,1,False
+sandboxes,1,False
+soql,1,False
+lightning experience,1,False
+deployments,1,False
+mulesoft,1,False
+platform developer,1,False
+change data capture,1,False
+agentforce,1,False
+portais de emprego,1,False
+veritas,1,False
+ambientes virtualizados,1,False
+de falhas,1,False
+plataformas sociais,1,False
+0800net,1,False
+data visualization tools knowledge,1,False
+de arquivos,1,False
+de imagens,1,False
+de ponto,1,False
+de frequencia,1,False
+prototipos,1,False
+tubest tubepro,1,False
+nesting avancado,1,False
+sites da,1,False
+smp,1,False
+estrategias digitais,1,False
+bd,1,False
+mensagens de texto,1,False
+erpnow,1,False
+portais de clientes,1,False
+personal system,1,False
+plus,1,False
+portal academico,1,False
+plataforma engage,1,False
+entrega,1,False
+manaus,1,False
+plataformas de atracao vagas,1,False
+explorer,1,False
+dados informatizados,1,False
+sistematizacao,1,False
+seller,1,False
+tabloide,1,False
+status,1,False
+rfis,1,False
+formatacao opticas,1,False
+log book,1,False
+base de conhecimentos,1,False
+desenvolvimento online,1,False
+integracao de plataformas,1,False
+de venda online,1,False
+screen recording,1,False
+tela,1,False
+livros digitais,1,False
+oop,1,False
+de sites,1,False
+aplicacoes,1,False
+painel inteligente,1,False
+base de dados operacional,1,False
+e identificacao,1,False
+instalado,1,False
+renderizacoes,1,False
+pedagio eletronico,1,False
+scripting,1,False
+sim,1,False
+computing,1,False
+qualp,1,False
+administration,1,False
+data metadata,1,False
+database,1,False
+metadata,1,False
+business rules,1,False
+disponibilidade,1,False
+correio eletronico,1,False
+time,1,False
+minesched,1,False
+plscadd,1,False
+qbd,1,False
+reunioes,1,False
+courier,1,False
+plataformas de gestao empresarial,1,False
+plataforma utilizada,1,False
+systems,1,False
+ansys,1,False
+ls dyna,1,False
+msc nastran,1,False
+textos,1,False
+plataformas de treinamento,1,False
+plataformas de treinamento presencial e online,1,False
+painel eletronico,1,False
+newsletters,1,False
+corporativa,1,False
+editar videos e imagens,1,False
+plataformas de lojas virtuais,1,False
+cadastro,1,False
+pdfs,1,False
+reunioes online,1,False
+aquisicao,1,False
+planning semanal,1,False
+dados e mar,1,False
+reservas,1,False
+de mobilidade,1,False
+notebooklm,1,True
+chromebooks,1,False
+informacao,1,False
+internos,1,False
+comando numerico computadorizado,1,False
+world,1,False
+bancos de,1,False
+nosso,1,False
+vmarket,1,False
+epm,1,False
+playbook de lancamentos,1,False
+acess,1,False
+e configuracao,1,False
+suporte avancado,1,False
+action360,1,False
+cron jobs,1,False
+bancos,1,False
+sentry,1,False
+plataformas comerciais,1,False
+direct,1,False
+computadorizados,1,False
+gfe,1,False
+account,1,False
+barthel,1,False
+eletronicamente,1,False
+streamers,1,False
+celery,1,False
+pull requests,1,False
+secret manager,1,False
+arquiteturas assincronas,1,False
+gke,1,False
+code,1,False
+backend celery,1,False
+qive,1,False
+fiscais,1,False
+plataformas de gestao e conferencia,1,False
+plataforma qive,1,False
+criar,1,False
+arla,1,False
+powercom brasil,1,False
+pacote officeboa,1,False
+de busca de,1,False
+de gestao de visitantes,1,False
+power shell,1,False
+eda,1,False
+canais de vendas online,1,False
+plataformas de pedidos,1,False
+mogo,1,False
+plataforma vitros ortho clinical diagnostics,1,False
+gestran,1,False
+campanhas de,1,False
+line,1,False
+lista,1,False
+plataforma de filmes e videos,1,False
+wpp,1,False
+balcao,1,False
+nine box,1,False
+wans,1,False
+problemas,1,False
+de roteamentos,1,False
+lans,1,False
+modulo financeiro,1,False
+plataforma de foodservice,1,False
+plataformas de entrega de,1,False
+cadastros,1,False
+desenho croqui,1,False
+planejamento 4d,1,False
+canais digitais de comunicacao,1,False
+e imagem,1,False
+hra,1,False
+grandes sites,1,False
+on sites,1,False
+de ensino,1,False
+portais didaticos,1,False
+advent geneva,1,False
+central de,1,False
+axios,1,False
+schemas legados,1,False
+schedulers,1,False
+frontend,1,False
+jobs,1,False
+daos,1,False
+es6+,1,False
+models,1,False
+consultas,1,False
+vite,1,False
+sequelize,1,False
+zustand,1,False
+gerenciamento de acessos,1,False
+help,1,False
+ambiente virtual de aprendizagem,1,False
+portais de compras,1,False
+portais convencionais,1,False
+sites de vagas da,1,False
+xmls,1,False
+faq,1,False
+cadastros informatizados,1,False
+controle integrado,1,False
+de comando,1,False
+vpn.seguranca,1,False
+job boards,1,False
+gifs,1,False
+dinamicos,1,False
+linguagens,1,False
+book,1,False
+exploracao digital,1,False
+plataformas de gerenciamento de projetos,1,False
+toogo,1,False
+de registros,1,False
+six,1,False
+plugg.to,1,False
+integradores hubs,1,False
+hubs,1,False
+wats,1,False
+plataformas de distribuicao,1,False
+channel manager,1,False
+visualizacao de dados,1,False
+empresa,1,False
+plataforma de treinamentos,1,False
+telemarkting,1,False
+autbank,1,False
+gestao de dados,1,False
+phyton,1,False
+team center,1,False
+matriz gut,1,False
+growth,1,False
+gemba,1,False
+workplace,1,False
+automate,1,False
+informatizadas,1,False
+macromedia dreamweaver,1,False
+paint shop pro,1,False
+macromedia freehand,1,False
+macromedia fireworks,1,False
+3ds max,1,False
+auto,1,False
+guia tecnico,1,False
+de delivery,1,False
+microssoldagem,1,False
